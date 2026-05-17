@@ -1,0 +1,827 @@
+date,batch_id,defect_type,total_units,defective_units
+2025-01-01,B-1000,Hydraulic,43,0
+2025-01-01,B-1001,Paint Finish,71,2
+2025-01-01,B-1002,Paint Finish,79,2
+2025-01-01,B-1003,Paint Finish,76,2
+2025-01-01,B-1004,Assembly,87,2
+2025-01-01,B-1005,Assembly,81,2
+2025-01-02,B-1006,Electrical,43,0
+2025-01-02,B-1007,Hydraulic,58,1
+2025-01-02,B-1008,Chassis Bend,95,0
+2025-01-02,B-1009,Electrical,40,0
+2025-01-02,B-1010,Assembly,94,2
+2025-01-02,B-1011,Assembly,81,2
+2025-01-03,B-1012,Chassis Bend,62,0
+2025-01-03,B-1013,Assembly,88,2
+2025-01-03,B-1014,Paint Finish,62,2
+2025-01-03,B-1015,Hydraulic,86,0
+2025-01-03,B-1016,Chassis Bend,62,0
+2025-01-03,B-1017,Hydraulic,73,1
+2025-01-04,B-1018,Paint Finish,64,2
+2025-01-04,B-1019,Chassis Bend,96,0
+2025-01-04,B-1020,Welding,94,2
+2025-01-04,B-1021,Electrical,74,1
+2025-01-04,B-1022,Assembly,49,0
+2025-01-05,B-1023,Chassis Bend,60,1
+2025-01-05,B-1024,Welding,94,3
+2025-01-05,B-1025,Electrical,41,0
+2025-01-06,B-1026,Assembly,93,1
+2025-01-06,B-1027,Assembly,88,1
+2025-01-06,B-1028,Assembly,92,2
+2025-01-06,B-1029,Welding,45,1
+2025-01-07,B-1030,Paint Finish,86,2
+2025-01-07,B-1031,Electrical,52,1
+2025-01-07,B-1032,Paint Finish,41,1
+2025-01-07,B-1033,Chassis Bend,66,0
+2025-01-07,B-1034,Electrical,99,1
+2025-01-08,B-1035,Hydraulic,56,0
+2025-01-08,B-1036,Hydraulic,75,0
+2025-01-08,B-1037,Electrical,65,1
+2025-01-08,B-1038,Electrical,68,0
+2025-01-08,B-1039,Chassis Bend,62,0
+2025-01-09,B-1040,Electrical,91,1
+2025-01-09,B-1041,Assembly,68,1
+2025-01-09,B-1042,Chassis Bend,86,0
+2025-01-10,B-1043,Hydraulic,81,1
+2025-01-10,B-1044,Electrical,66,1
+2025-01-10,B-1045,Chassis Bend,64,0
+2025-01-11,B-1046,Paint Finish,61,1
+2025-01-11,B-1047,Chassis Bend,75,0
+2025-01-11,B-1048,Paint Finish,62,1
+2025-01-11,B-1049,Hydraulic,93,1
+2025-01-12,B-1050,Electrical,91,1
+2025-01-12,B-1051,Assembly,90,2
+2025-01-12,B-1052,Welding,91,2
+2025-01-12,B-1053,Electrical,71,0
+2025-01-12,B-1054,Electrical,44,0
+2025-01-12,B-1055,Hydraulic,50,0
+2025-01-13,B-1056,Electrical,68,0
+2025-01-13,B-1057,Welding,81,2
+2025-01-13,B-1058,Electrical,46,1
+2025-01-13,B-1059,Assembly,69,1
+2025-01-13,B-1060,Assembly,70,2
+2025-01-13,B-1061,Paint Finish,71,2
+2025-01-14,B-1062,Paint Finish,41,1
+2025-01-14,B-1063,Chassis Bend,56,0
+2025-01-14,B-1064,Assembly,70,1
+2025-01-14,B-1065,Hydraulic,50,0
+2025-01-15,B-1066,Paint Finish,86,2
+2025-01-15,B-1067,Welding,56,2
+2025-01-15,B-1068,Welding,71,2
+2025-01-15,B-1069,Paint Finish,92,3
+2025-01-16,B-1070,Electrical,63,0
+2025-01-16,B-1071,Assembly,65,1
+2025-01-16,B-1072,Assembly,82,2
+2025-01-16,B-1073,Assembly,51,1
+2025-01-17,B-1074,Paint Finish,93,3
+2025-01-17,B-1075,Electrical,41,0
+2025-01-17,B-1076,Chassis Bend,59,0
+2025-01-18,B-1077,Electrical,49,1
+2025-01-18,B-1078,Hydraulic,72,1
+2025-01-18,B-1079,Paint Finish,93,2
+2025-01-18,B-1080,Hydraulic,93,1
+2025-01-18,B-1081,Paint Finish,59,1
+2025-01-18,B-1082,Paint Finish,80,2
+2025-01-19,B-1083,Electrical,41,0
+2025-01-19,B-1084,Paint Finish,51,1
+2025-01-19,B-1085,Welding,71,2
+2025-01-20,B-1086,Electrical,78,1
+2025-01-20,B-1087,Electrical,90,1
+2025-01-20,B-1088,Assembly,93,2
+2025-01-20,B-1089,Chassis Bend,96,0
+2025-01-20,B-1090,Electrical,54,1
+2025-01-20,B-1091,Hydraulic,59,0
+2025-01-21,B-1092,Chassis Bend,49,0
+2025-01-21,B-1093,Chassis Bend,57,0
+2025-01-21,B-1094,Electrical,97,1
+2025-01-22,B-1095,Hydraulic,75,0
+2025-01-22,B-1096,Hydraulic,53,1
+2025-01-22,B-1097,Welding,64,2
+2025-01-22,B-1098,Paint Finish,59,1
+2025-01-23,B-1099,Hydraulic,71,0
+2025-01-23,B-1100,Hydraulic,98,1
+2025-01-23,B-1101,Assembly,79,1
+2025-01-23,B-1102,Chassis Bend,70,0
+2025-01-23,B-1103,Welding,55,2
+2025-01-24,B-1104,Chassis Bend,46,0
+2025-01-24,B-1105,Welding,83,3
+2025-01-24,B-1106,Electrical,86,1
+2025-01-24,B-1107,Assembly,84,1
+2025-01-25,B-1108,Chassis Bend,98,0
+2025-01-25,B-1109,Hydraulic,72,1
+2025-01-25,B-1110,Electrical,56,0
+2025-01-25,B-1111,Chassis Bend,93,1
+2025-01-25,B-1112,Hydraulic,79,1
+2025-01-25,B-1113,Hydraulic,74,1
+2025-01-26,B-1114,Chassis Bend,64,0
+2025-01-26,B-1115,Electrical,44,0
+2025-01-26,B-1116,Welding,47,1
+2025-01-26,B-1117,Assembly,62,1
+2025-01-27,B-1118,Assembly,63,1
+2025-01-27,B-1119,Assembly,65,1
+2025-01-27,B-1120,Welding,42,1
+2025-01-27,B-1121,Welding,92,3
+2025-01-28,B-1122,Chassis Bend,59,0
+2025-01-28,B-1123,Assembly,87,1
+2025-01-28,B-1124,Assembly,99,2
+2025-01-29,B-1125,Electrical,51,1
+2025-01-29,B-1126,Electrical,48,0
+2025-01-29,B-1127,Chassis Bend,58,0
+2025-01-29,B-1128,Hydraulic,82,1
+2025-01-29,B-1129,Chassis Bend,96,0
+2025-01-29,B-1130,Hydraulic,86,1
+2025-01-30,B-1131,Electrical,58,1
+2025-01-30,B-1132,Assembly,65,1
+2025-01-30,B-1133,Hydraulic,82,1
+2025-01-30,B-1134,Assembly,59,1
+2025-01-30,B-1135,Electrical,90,1
+2025-01-31,B-1136,Assembly,53,1
+2025-01-31,B-1137,Assembly,66,1
+2025-01-31,B-1138,Assembly,82,2
+2025-01-31,B-1139,Electrical,85,1
+2025-01-31,B-1140,Electrical,81,1
+2025-02-01,B-1141,Assembly,47,0
+2025-02-01,B-1142,Assembly,86,2
+2025-02-01,B-1143,Welding,43,1
+2025-02-01,B-1144,Chassis Bend,77,0
+2025-02-01,B-1145,Hydraulic,90,1
+2025-02-01,B-1146,Welding,92,4
+2025-02-02,B-1147,Chassis Bend,93,0
+2025-02-02,B-1148,Electrical,93,1
+2025-02-02,B-1149,Chassis Bend,88,0
+2025-02-03,B-1150,Welding,93,3
+2025-02-03,B-1151,Paint Finish,62,1
+2025-02-03,B-1152,Welding,86,3
+2025-02-03,B-1153,Hydraulic,93,1
+2025-02-03,B-1154,Chassis Bend,75,0
+2025-02-03,B-1155,Electrical,69,1
+2025-02-04,B-1156,Chassis Bend,85,1
+2025-02-04,B-1157,Chassis Bend,84,1
+2025-02-04,B-1158,Chassis Bend,90,0
+2025-02-04,B-1159,Hydraulic,86,1
+2025-02-04,B-1160,Paint Finish,91,2
+2025-02-04,B-1161,Welding,62,2
+2025-02-05,B-1162,Paint Finish,56,1
+2025-02-05,B-1163,Paint Finish,49,1
+2025-02-05,B-1164,Hydraulic,87,0
+2025-02-05,B-1165,Electrical,66,0
+2025-02-06,B-1166,Electrical,92,1
+2025-02-06,B-1167,Electrical,56,0
+2025-02-06,B-1168,Electrical,65,1
+2025-02-06,B-1169,Paint Finish,69,2
+2025-02-06,B-1170,Hydraulic,74,0
+2025-02-06,B-1171,Paint Finish,75,2
+2025-02-07,B-1172,Chassis Bend,66,0
+2025-02-07,B-1173,Electrical,67,1
+2025-02-07,B-1174,Assembly,74,1
+2025-02-07,B-1175,Hydraulic,43,0
+2025-02-07,B-1176,Chassis Bend,87,1
+2025-02-08,B-1177,Electrical,80,1
+2025-02-08,B-1178,Assembly,61,1
+2025-02-08,B-1179,Chassis Bend,51,0
+2025-02-08,B-1180,Hydraulic,65,0
+2025-02-08,B-1181,Paint Finish,40,1
+2025-02-09,B-1182,Chassis Bend,84,1
+2025-02-09,B-1183,Chassis Bend,47,0
+2025-02-09,B-1184,Chassis Bend,57,0
+2025-02-09,B-1185,Paint Finish,96,2
+2025-02-10,B-1186,Chassis Bend,51,0
+2025-02-10,B-1187,Welding,78,3
+2025-02-10,B-1188,Hydraulic,51,0
+2025-02-11,B-1189,Paint Finish,92,3
+2025-02-11,B-1190,Electrical,92,0
+2025-02-11,B-1191,Assembly,42,0
+2025-02-11,B-1192,Hydraulic,77,1
+2025-02-12,B-1193,Paint Finish,98,2
+2025-02-12,B-1194,Paint Finish,98,2
+2025-02-12,B-1195,Hydraulic,73,0
+2025-02-12,B-1196,Electrical,41,0
+2025-02-12,B-1197,Welding,81,2
+2025-02-12,B-1198,Assembly,60,1
+2025-02-13,B-1199,Electrical,78,1
+2025-02-13,B-1200,Welding,90,3
+2025-02-13,B-1201,Chassis Bend,84,0
+2025-02-13,B-1202,Hydraulic,62,1
+2025-02-14,B-1203,Paint Finish,98,3
+2025-02-14,B-1204,Hydraulic,97,0
+2025-02-14,B-1205,Assembly,42,1
+2025-02-14,B-1206,Assembly,68,1
+2025-02-14,B-1207,Chassis Bend,86,0
+2025-02-14,B-1208,Assembly,58,1
+2025-02-15,B-1209,Electrical,97,1
+2025-02-15,B-1210,Hydraulic,90,0
+2025-02-15,B-1211,Hydraulic,47,1
+2025-02-15,B-1212,Electrical,48,0
+2025-02-15,B-1213,Welding,92,4
+2025-02-16,B-1214,Paint Finish,77,1
+2025-02-16,B-1215,Welding,63,2
+2025-02-16,B-1216,Paint Finish,40,1
+2025-02-16,B-1217,Welding,85,2
+2025-02-16,B-1218,Welding,51,1
+2025-02-17,B-1219,Chassis Bend,85,0
+2025-02-17,B-1220,Assembly,96,2
+2025-02-17,B-1221,Assembly,44,0
+2025-02-17,B-1222,Assembly,52,1
+2025-02-18,B-1223,Electrical,98,1
+2025-02-18,B-1224,Assembly,67,1
+2025-02-18,B-1225,Welding,71,2
+2025-02-18,B-1226,Electrical,59,0
+2025-02-19,B-1227,Paint Finish,96,2
+2025-02-19,B-1228,Chassis Bend,65,0
+2025-02-19,B-1229,Chassis Bend,87,0
+2025-02-19,B-1230,Welding,44,1
+2025-02-20,B-1231,Paint Finish,86,2
+2025-02-20,B-1232,Hydraulic,94,1
+2025-02-20,B-1233,Hydraulic,51,0
+2025-02-20,B-1234,Assembly,96,2
+2025-02-21,B-1235,Paint Finish,92,3
+2025-02-21,B-1236,Hydraulic,93,0
+2025-02-21,B-1237,Welding,80,2
+2025-02-21,B-1238,Chassis Bend,94,0
+2025-02-21,B-1239,Assembly,93,1
+2025-02-22,B-1240,Electrical,67,1
+2025-02-22,B-1241,Assembly,72,1
+2025-02-22,B-1242,Hydraulic,91,0
+2025-02-22,B-1243,Paint Finish,76,2
+2025-02-22,B-1244,Chassis Bend,74,0
+2025-02-23,B-1245,Chassis Bend,99,0
+2025-02-23,B-1246,Assembly,67,1
+2025-02-23,B-1247,Electrical,85,1
+2025-02-23,B-1248,Hydraulic,61,0
+2025-02-23,B-1249,Welding,60,2
+2025-02-24,B-1250,Assembly,62,1
+2025-02-24,B-1251,Assembly,82,1
+2025-02-24,B-1252,Hydraulic,69,1
+2025-02-24,B-1253,Welding,62,2
+2025-02-25,B-1254,Assembly,62,1
+2025-02-25,B-1255,Assembly,57,1
+2025-02-25,B-1256,Paint Finish,90,2
+2025-02-25,B-1257,Electrical,87,1
+2025-02-25,B-1258,Welding,66,2
+2025-02-26,B-1259,Hydraulic,70,1
+2025-02-26,B-1260,Hydraulic,87,1
+2025-02-26,B-1261,Electrical,62,0
+2025-02-27,B-1262,Welding,67,2
+2025-02-27,B-1263,Welding,41,1
+2025-02-27,B-1264,Chassis Bend,80,1
+2025-02-28,B-1265,Chassis Bend,77,0
+2025-02-28,B-1266,Paint Finish,53,1
+2025-02-28,B-1267,Hydraulic,94,1
+2025-03-01,B-1268,Paint Finish,58,1
+2025-03-01,B-1269,Hydraulic,91,0
+2025-03-01,B-1270,Chassis Bend,74,0
+2025-03-01,B-1271,Hydraulic,64,0
+2025-03-01,B-1272,Paint Finish,82,2
+2025-03-01,B-1273,Hydraulic,73,1
+2025-03-02,B-1274,Chassis Bend,64,1
+2025-03-02,B-1275,Paint Finish,40,1
+2025-03-02,B-1276,Electrical,73,1
+2025-03-02,B-1277,Paint Finish,57,1
+2025-03-02,B-1278,Chassis Bend,84,0
+2025-03-03,B-1279,Welding,71,3
+2025-03-03,B-1280,Paint Finish,78,3
+2025-03-03,B-1281,Electrical,96,2
+2025-03-03,B-1282,Electrical,63,1
+2025-03-04,B-1283,Electrical,54,1
+2025-03-04,B-1284,Hydraulic,48,1
+2025-03-04,B-1285,Welding,43,1
+2025-03-04,B-1286,Welding,74,4
+2025-03-04,B-1287,Hydraulic,94,1
+2025-03-05,B-1288,Paint Finish,86,3
+2025-03-05,B-1289,Paint Finish,43,1
+2025-03-05,B-1290,Welding,70,4
+2025-03-05,B-1291,Chassis Bend,87,0
+2025-03-06,B-1292,Assembly,92,2
+2025-03-06,B-1293,Hydraulic,81,1
+2025-03-06,B-1294,Electrical,52,1
+2025-03-06,B-1295,Welding,99,5
+2025-03-07,B-1296,Electrical,93,1
+2025-03-07,B-1297,Hydraulic,79,2
+2025-03-07,B-1298,Paint Finish,53,2
+2025-03-07,B-1299,Welding,94,4
+2025-03-08,B-1300,Welding,83,2
+2025-03-08,B-1301,Hydraulic,64,0
+2025-03-08,B-1302,Paint Finish,67,2
+2025-03-08,B-1303,Paint Finish,42,1
+2025-03-08,B-1304,Chassis Bend,50,0
+2025-03-08,B-1305,Assembly,44,0
+2025-03-09,B-1306,Chassis Bend,58,0
+2025-03-09,B-1307,Welding,55,1
+2025-03-09,B-1308,Electrical,64,1
+2025-03-09,B-1309,Chassis Bend,94,0
+2025-03-09,B-1310,Electrical,77,1
+2025-03-09,B-1311,Welding,58,1
+2025-03-10,B-1312,Assembly,93,2
+2025-03-10,B-1313,Electrical,67,1
+2025-03-10,B-1314,Hydraulic,56,1
+2025-03-10,B-1315,Paint Finish,66,3
+2025-03-10,B-1316,Chassis Bend,64,1
+2025-03-11,B-1317,Hydraulic,45,0
+2025-03-11,B-1318,Welding,94,5
+2025-03-11,B-1319,Paint Finish,50,1
+2025-03-11,B-1320,Electrical,73,2
+2025-03-11,B-1321,Hydraulic,77,1
+2025-03-12,B-1322,Hydraulic,87,1
+2025-03-12,B-1323,Chassis Bend,78,1
+2025-03-12,B-1324,Electrical,90,1
+2025-03-12,B-1325,Assembly,61,2
+2025-03-13,B-1326,Hydraulic,40,0
+2025-03-13,B-1327,Chassis Bend,95,0
+2025-03-13,B-1328,Assembly,98,2
+2025-03-14,B-1329,Assembly,46,1
+2025-03-14,B-1330,Chassis Bend,55,0
+2025-03-14,B-1331,Welding,62,3
+2025-03-14,B-1332,Hydraulic,81,1
+2025-03-14,B-1333,Hydraulic,75,1
+2025-03-14,B-1334,Assembly,56,1
+2025-03-15,B-1335,Assembly,71,1
+2025-03-15,B-1336,Electrical,74,1
+2025-03-15,B-1337,Hydraulic,87,1
+2025-03-15,B-1338,Welding,70,2
+2025-03-15,B-1339,Paint Finish,91,2
+2025-03-15,B-1340,Paint Finish,53,1
+2025-03-16,B-1341,Paint Finish,66,2
+2025-03-16,B-1342,Assembly,47,1
+2025-03-16,B-1343,Welding,52,1
+2025-03-16,B-1344,Hydraulic,79,0
+2025-03-17,B-1345,Welding,91,4
+2025-03-17,B-1346,Chassis Bend,73,0
+2025-03-17,B-1347,Welding,53,2
+2025-03-17,B-1348,Chassis Bend,57,0
+2025-03-18,B-1349,Hydraulic,70,1
+2025-03-18,B-1350,Assembly,53,1
+2025-03-18,B-1351,Hydraulic,56,1
+2025-03-18,B-1352,Chassis Bend,95,1
+2025-03-18,B-1353,Hydraulic,60,1
+2025-03-19,B-1354,Paint Finish,76,3
+2025-03-19,B-1355,Assembly,88,2
+2025-03-19,B-1356,Paint Finish,97,4
+2025-03-19,B-1357,Paint Finish,78,3
+2025-03-19,B-1358,Welding,56,2
+2025-03-20,B-1359,Assembly,55,1
+2025-03-20,B-1360,Welding,79,3
+2025-03-20,B-1361,Paint Finish,96,3
+2025-03-20,B-1362,Chassis Bend,75,1
+2025-03-20,B-1363,Paint Finish,61,2
+2025-03-20,B-1364,Assembly,77,1
+2025-03-21,B-1365,Welding,46,2
+2025-03-21,B-1366,Electrical,40,0
+2025-03-21,B-1367,Assembly,57,1
+2025-03-21,B-1368,Welding,71,3
+2025-03-22,B-1369,Electrical,94,2
+2025-03-22,B-1370,Paint Finish,55,1
+2025-03-22,B-1371,Welding,81,2
+2025-03-23,B-1372,Hydraulic,93,1
+2025-03-23,B-1373,Hydraulic,82,1
+2025-03-23,B-1374,Paint Finish,54,1
+2025-03-23,B-1375,Chassis Bend,90,1
+2025-03-24,B-1376,Assembly,43,1
+2025-03-24,B-1377,Paint Finish,57,2
+2025-03-24,B-1378,Chassis Bend,45,0
+2025-03-24,B-1379,Chassis Bend,43,0
+2025-03-25,B-1380,Hydraulic,82,1
+2025-03-25,B-1381,Welding,53,2
+2025-03-25,B-1382,Paint Finish,51,1
+2025-03-25,B-1383,Chassis Bend,90,1
+2025-03-26,B-1384,Chassis Bend,66,1
+2025-03-26,B-1385,Welding,93,4
+2025-03-26,B-1386,Assembly,86,2
+2025-03-26,B-1387,Electrical,96,2
+2025-03-26,B-1388,Hydraulic,69,1
+2025-03-26,B-1389,Chassis Bend,59,0
+2025-03-27,B-1390,Paint Finish,81,3
+2025-03-27,B-1391,Paint Finish,69,2
+2025-03-27,B-1392,Chassis Bend,56,0
+2025-03-28,B-1393,Chassis Bend,54,1
+2025-03-28,B-1394,Assembly,42,1
+2025-03-28,B-1395,Assembly,73,2
+2025-03-29,B-1396,Hydraulic,91,1
+2025-03-29,B-1397,Welding,76,3
+2025-03-29,B-1398,Hydraulic,66,1
+2025-03-30,B-1399,Hydraulic,98,1
+2025-03-30,B-1400,Electrical,65,1
+2025-03-30,B-1401,Assembly,49,0
+2025-03-30,B-1402,Electrical,98,1
+2025-03-30,B-1403,Paint Finish,83,2
+2025-03-30,B-1404,Chassis Bend,43,0
+2025-03-31,B-1405,Assembly,71,2
+2025-03-31,B-1406,Hydraulic,89,1
+2025-03-31,B-1407,Chassis Bend,51,0
+2025-03-31,B-1408,Electrical,80,2
+2025-03-31,B-1409,Hydraulic,86,1
+2025-04-01,B-1410,Chassis Bend,57,0
+2025-04-01,B-1411,Paint Finish,62,1
+2025-04-01,B-1412,Electrical,54,1
+2025-04-01,B-1413,Electrical,72,0
+2025-04-01,B-1414,Welding,66,2
+2025-04-02,B-1415,Paint Finish,94,2
+2025-04-02,B-1416,Chassis Bend,62,0
+2025-04-02,B-1417,Hydraulic,53,0
+2025-04-02,B-1418,Assembly,54,0
+2025-04-03,B-1419,Welding,72,2
+2025-04-03,B-1420,Assembly,46,1
+2025-04-03,B-1421,Paint Finish,70,2
+2025-04-03,B-1422,Welding,80,3
+2025-04-04,B-1423,Chassis Bend,71,0
+2025-04-04,B-1424,Paint Finish,46,1
+2025-04-04,B-1425,Hydraulic,75,0
+2025-04-04,B-1426,Welding,56,1
+2025-04-04,B-1427,Paint Finish,86,2
+2025-04-04,B-1428,Welding,51,1
+2025-04-05,B-1429,Electrical,66,0
+2025-04-05,B-1430,Assembly,85,2
+2025-04-05,B-1431,Electrical,41,0
+2025-04-05,B-1432,Welding,52,2
+2025-04-06,B-1433,Welding,65,2
+2025-04-06,B-1434,Hydraulic,64,0
+2025-04-06,B-1435,Chassis Bend,92,0
+2025-04-06,B-1436,Chassis Bend,63,0
+2025-04-07,B-1437,Hydraulic,63,1
+2025-04-07,B-1438,Welding,71,2
+2025-04-07,B-1439,Welding,63,2
+2025-04-08,B-1440,Paint Finish,92,3
+2025-04-08,B-1441,Paint Finish,79,2
+2025-04-08,B-1442,Paint Finish,60,2
+2025-04-09,B-1443,Hydraulic,49,0
+2025-04-09,B-1444,Electrical,81,1
+2025-04-09,B-1445,Welding,57,2
+2025-04-09,B-1446,Hydraulic,88,1
+2025-04-09,B-1447,Assembly,57,1
+2025-04-09,B-1448,Assembly,95,1
+2025-04-10,B-1449,Assembly,54,1
+2025-04-10,B-1450,Assembly,76,1
+2025-04-10,B-1451,Welding,65,2
+2025-04-11,B-1452,Welding,67,2
+2025-04-11,B-1453,Assembly,92,1
+2025-04-11,B-1454,Assembly,81,1
+2025-04-11,B-1455,Electrical,72,1
+2025-04-12,B-1456,Assembly,42,1
+2025-04-12,B-1457,Assembly,65,1
+2025-04-12,B-1458,Hydraulic,75,1
+2025-04-12,B-1459,Chassis Bend,85,0
+2025-04-12,B-1460,Hydraulic,63,1
+2025-04-13,B-1461,Welding,88,3
+2025-04-13,B-1462,Paint Finish,55,1
+2025-04-13,B-1463,Electrical,78,1
+2025-04-14,B-1464,Welding,55,1
+2025-04-14,B-1465,Paint Finish,65,2
+2025-04-14,B-1466,Paint Finish,72,1
+2025-04-14,B-1467,Assembly,59,1
+2025-04-14,B-1468,Assembly,65,1
+2025-04-14,B-1469,Chassis Bend,83,0
+2025-04-15,B-1470,Welding,83,3
+2025-04-15,B-1471,Chassis Bend,63,0
+2025-04-15,B-1472,Hydraulic,65,0
+2025-04-15,B-1473,Paint Finish,75,1
+2025-04-16,B-1474,Hydraulic,54,0
+2025-04-16,B-1475,Electrical,87,1
+2025-04-16,B-1476,Assembly,59,1
+2025-04-16,B-1477,Electrical,94,1
+2025-04-16,B-1478,Chassis Bend,75,0
+2025-04-17,B-1479,Hydraulic,83,1
+2025-04-17,B-1480,Electrical,52,0
+2025-04-17,B-1481,Electrical,51,1
+2025-04-17,B-1482,Hydraulic,69,0
+2025-04-18,B-1483,Assembly,71,1
+2025-04-18,B-1484,Hydraulic,66,0
+2025-04-18,B-1485,Assembly,87,2
+2025-04-18,B-1486,Assembly,54,0
+2025-04-18,B-1487,Hydraulic,62,0
+2025-04-19,B-1488,Hydraulic,42,0
+2025-04-19,B-1489,Hydraulic,65,1
+2025-04-19,B-1490,Assembly,96,2
+2025-04-19,B-1491,Hydraulic,81,1
+2025-04-19,B-1492,Chassis Bend,53,0
+2025-04-20,B-1493,Chassis Bend,83,0
+2025-04-20,B-1494,Paint Finish,49,1
+2025-04-20,B-1495,Chassis Bend,42,0
+2025-04-20,B-1496,Electrical,40,0
+2025-04-21,B-1497,Paint Finish,52,1
+2025-04-21,B-1498,Welding,61,2
+2025-04-21,B-1499,Assembly,44,1
+2025-04-21,B-1500,Paint Finish,56,1
+2025-04-22,B-1501,Assembly,90,2
+2025-04-22,B-1502,Welding,51,1
+2025-04-22,B-1503,Assembly,97,1
+2025-04-22,B-1504,Paint Finish,75,2
+2025-04-22,B-1505,Electrical,87,0
+2025-04-22,B-1506,Hydraulic,51,0
+2025-04-23,B-1507,Hydraulic,89,1
+2025-04-23,B-1508,Paint Finish,83,1
+2025-04-23,B-1509,Welding,59,2
+2025-04-23,B-1510,Chassis Bend,77,0
+2025-04-24,B-1511,Electrical,61,1
+2025-04-24,B-1512,Chassis Bend,97,1
+2025-04-24,B-1513,Chassis Bend,89,0
+2025-04-24,B-1514,Hydraulic,49,0
+2025-04-24,B-1515,Welding,60,2
+2025-04-24,B-1516,Welding,63,2
+2025-04-25,B-1517,Welding,67,2
+2025-04-25,B-1518,Paint Finish,51,1
+2025-04-25,B-1519,Welding,85,3
+2025-04-25,B-1520,Paint Finish,71,2
+2025-04-25,B-1521,Paint Finish,50,1
+2025-04-25,B-1522,Chassis Bend,79,0
+2025-04-26,B-1523,Welding,46,1
+2025-04-26,B-1524,Welding,57,2
+2025-04-26,B-1525,Assembly,59,1
+2025-04-26,B-1526,Paint Finish,93,2
+2025-04-26,B-1527,Hydraulic,63,1
+2025-04-27,B-1528,Electrical,49,1
+2025-04-27,B-1529,Paint Finish,41,1
+2025-04-27,B-1530,Hydraulic,72,1
+2025-04-28,B-1531,Assembly,81,2
+2025-04-28,B-1532,Assembly,69,1
+2025-04-28,B-1533,Chassis Bend,98,0
+2025-04-28,B-1534,Paint Finish,51,1
+2025-04-28,B-1535,Paint Finish,47,1
+2025-04-28,B-1536,Paint Finish,44,1
+2025-04-29,B-1537,Hydraulic,58,0
+2025-04-29,B-1538,Assembly,79,1
+2025-04-29,B-1539,Paint Finish,51,1
+2025-04-30,B-1540,Hydraulic,57,1
+2025-04-30,B-1541,Paint Finish,51,1
+2025-04-30,B-1542,Paint Finish,46,1
+2025-04-30,B-1543,Chassis Bend,51,0
+2025-04-30,B-1544,Hydraulic,71,1
+2025-04-30,B-1545,Paint Finish,50,1
+2025-05-01,B-1546,Chassis Bend,92,0
+2025-05-01,B-1547,Electrical,81,1
+2025-05-01,B-1548,Electrical,54,1
+2025-05-02,B-1549,Assembly,43,1
+2025-05-02,B-1550,Hydraulic,76,1
+2025-05-02,B-1551,Hydraulic,84,1
+2025-05-03,B-1552,Hydraulic,79,0
+2025-05-03,B-1553,Chassis Bend,55,0
+2025-05-03,B-1554,Hydraulic,43,0
+2025-05-03,B-1555,Electrical,83,1
+2025-05-03,B-1556,Welding,87,2
+2025-05-04,B-1557,Chassis Bend,44,0
+2025-05-04,B-1558,Assembly,67,1
+2025-05-04,B-1559,Paint Finish,85,2
+2025-05-04,B-1560,Hydraulic,81,1
+2025-05-04,B-1561,Assembly,53,1
+2025-05-04,B-1562,Hydraulic,43,0
+2025-05-05,B-1563,Hydraulic,80,1
+2025-05-05,B-1564,Assembly,49,1
+2025-05-05,B-1565,Hydraulic,77,0
+2025-05-05,B-1566,Assembly,93,1
+2025-05-05,B-1567,Electrical,93,2
+2025-05-05,B-1568,Electrical,55,1
+2025-05-06,B-1569,Electrical,73,1
+2025-05-06,B-1570,Hydraulic,48,0
+2025-05-06,B-1571,Assembly,82,1
+2025-05-06,B-1572,Paint Finish,96,3
+2025-05-06,B-1573,Hydraulic,43,0
+2025-05-06,B-1574,Paint Finish,84,2
+2025-05-07,B-1575,Electrical,55,0
+2025-05-07,B-1576,Paint Finish,73,2
+2025-05-07,B-1577,Paint Finish,71,1
+2025-05-07,B-1578,Assembly,98,2
+2025-05-08,B-1579,Chassis Bend,81,0
+2025-05-08,B-1580,Chassis Bend,88,1
+2025-05-08,B-1581,Electrical,61,1
+2025-05-08,B-1582,Electrical,48,0
+2025-05-09,B-1583,Chassis Bend,88,0
+2025-05-09,B-1584,Assembly,70,1
+2025-05-09,B-1585,Welding,94,3
+2025-05-09,B-1586,Welding,55,2
+2025-05-10,B-1587,Electrical,66,1
+2025-05-10,B-1588,Electrical,69,1
+2025-05-10,B-1589,Chassis Bend,42,0
+2025-05-10,B-1590,Welding,89,4
+2025-05-10,B-1591,Welding,99,3
+2025-05-11,B-1592,Electrical,95,2
+2025-05-11,B-1593,Paint Finish,70,2
+2025-05-11,B-1594,Electrical,92,0
+2025-05-12,B-1595,Hydraulic,55,0
+2025-05-12,B-1596,Paint Finish,56,1
+2025-05-12,B-1597,Chassis Bend,58,0
+2025-05-12,B-1598,Chassis Bend,53,0
+2025-05-12,B-1599,Electrical,59,1
+2025-05-12,B-1600,Welding,83,2
+2025-05-13,B-1601,Paint Finish,98,3
+2025-05-13,B-1602,Paint Finish,94,2
+2025-05-13,B-1603,Hydraulic,80,0
+2025-05-13,B-1604,Paint Finish,97,2
+2025-05-13,B-1605,Electrical,66,1
+2025-05-13,B-1606,Welding,60,2
+2025-05-14,B-1607,Hydraulic,53,0
+2025-05-14,B-1608,Welding,88,2
+2025-05-14,B-1609,Welding,97,3
+2025-05-14,B-1610,Hydraulic,91,1
+2025-05-14,B-1611,Assembly,82,2
+2025-05-15,B-1612,Chassis Bend,52,0
+2025-05-15,B-1613,Assembly,68,1
+2025-05-15,B-1614,Electrical,97,1
+2025-05-16,B-1615,Welding,96,4
+2025-05-16,B-1616,Hydraulic,66,1
+2025-05-16,B-1617,Chassis Bend,55,0
+2025-05-16,B-1618,Chassis Bend,59,0
+2025-05-17,B-1619,Hydraulic,44,0
+2025-05-17,B-1620,Welding,45,1
+2025-05-17,B-1621,Welding,72,2
+2025-05-17,B-1622,Hydraulic,81,1
+2025-05-17,B-1623,Assembly,79,2
+2025-05-17,B-1624,Chassis Bend,84,0
+2025-05-18,B-1625,Electrical,91,1
+2025-05-18,B-1626,Chassis Bend,60,0
+2025-05-18,B-1627,Welding,52,2
+2025-05-18,B-1628,Hydraulic,56,1
+2025-05-18,B-1629,Chassis Bend,58,0
+2025-05-18,B-1630,Assembly,81,1
+2025-05-19,B-1631,Paint Finish,66,1
+2025-05-19,B-1632,Assembly,75,1
+2025-05-19,B-1633,Paint Finish,78,2
+2025-05-20,B-1634,Welding,46,1
+2025-05-20,B-1635,Hydraulic,79,0
+2025-05-20,B-1636,Hydraulic,64,0
+2025-05-20,B-1637,Hydraulic,43,0
+2025-05-20,B-1638,Chassis Bend,90,0
+2025-05-21,B-1639,Assembly,96,2
+2025-05-21,B-1640,Chassis Bend,56,0
+2025-05-21,B-1641,Welding,74,3
+2025-05-21,B-1642,Electrical,71,0
+2025-05-22,B-1643,Electrical,63,1
+2025-05-22,B-1644,Assembly,61,1
+2025-05-22,B-1645,Electrical,51,0
+2025-05-22,B-1646,Hydraulic,88,1
+2025-05-22,B-1647,Assembly,86,1
+2025-05-22,B-1648,Electrical,78,1
+2025-05-23,B-1649,Assembly,85,2
+2025-05-23,B-1650,Welding,98,3
+2025-05-23,B-1651,Chassis Bend,83,1
+2025-05-23,B-1652,Electrical,73,0
+2025-05-23,B-1653,Assembly,77,1
+2025-05-23,B-1654,Welding,98,3
+2025-05-24,B-1655,Assembly,90,2
+2025-05-24,B-1656,Electrical,53,1
+2025-05-24,B-1657,Electrical,78,1
+2025-05-24,B-1658,Electrical,67,0
+2025-05-24,B-1659,Chassis Bend,53,0
+2025-05-25,B-1660,Hydraulic,59,0
+2025-05-25,B-1661,Welding,43,1
+2025-05-25,B-1662,Electrical,96,2
+2025-05-25,B-1663,Paint Finish,83,1
+2025-05-25,B-1664,Electrical,99,1
+2025-05-25,B-1665,Paint Finish,41,1
+2025-05-26,B-1666,Welding,97,3
+2025-05-26,B-1667,Assembly,80,1
+2025-05-26,B-1668,Paint Finish,94,2
+2025-05-26,B-1669,Hydraulic,77,1
+2025-05-26,B-1670,Electrical,73,1
+2025-05-26,B-1671,Paint Finish,45,1
+2025-05-27,B-1672,Assembly,42,0
+2025-05-27,B-1673,Assembly,49,0
+2025-05-27,B-1674,Hydraulic,51,0
+2025-05-27,B-1675,Hydraulic,46,0
+2025-05-27,B-1676,Paint Finish,43,1
+2025-05-27,B-1677,Electrical,56,0
+2025-05-28,B-1678,Paint Finish,71,1
+2025-05-28,B-1679,Assembly,52,0
+2025-05-28,B-1680,Electrical,77,1
+2025-05-29,B-1681,Electrical,42,0
+2025-05-29,B-1682,Chassis Bend,79,0
+2025-05-29,B-1683,Electrical,95,1
+2025-05-29,B-1684,Electrical,52,1
+2025-05-29,B-1685,Assembly,52,1
+2025-05-30,B-1686,Welding,79,2
+2025-05-30,B-1687,Paint Finish,80,1
+2025-05-30,B-1688,Paint Finish,91,2
+2025-05-30,B-1689,Assembly,82,2
+2025-05-30,B-1690,Assembly,86,2
+2025-05-30,B-1691,Electrical,74,1
+2025-05-31,B-1692,Electrical,44,1
+2025-05-31,B-1693,Welding,52,1
+2025-05-31,B-1694,Electrical,84,1
+2025-05-31,B-1695,Welding,49,1
+2025-05-31,B-1696,Hydraulic,93,0
+2025-05-31,B-1697,Hydraulic,95,1
+2025-06-01,B-1698,Hydraulic,46,0
+2025-06-01,B-1699,Electrical,81,1
+2025-06-01,B-1700,Assembly,47,1
+2025-06-01,B-1701,Paint Finish,84,3
+2025-06-02,B-1702,Electrical,71,1
+2025-06-02,B-1703,Welding,89,4
+2025-06-02,B-1704,Welding,78,3
+2025-06-02,B-1705,Hydraulic,45,0
+2025-06-02,B-1706,Chassis Bend,85,0
+2025-06-03,B-1707,Electrical,61,1
+2025-06-03,B-1708,Welding,99,5
+2025-06-03,B-1709,Welding,76,4
+2025-06-03,B-1710,Paint Finish,61,2
+2025-06-03,B-1711,Paint Finish,78,3
+2025-06-03,B-1712,Hydraulic,92,1
+2025-06-04,B-1713,Paint Finish,49,1
+2025-06-04,B-1714,Paint Finish,83,3
+2025-06-04,B-1715,Chassis Bend,55,0
+2025-06-04,B-1716,Electrical,73,1
+2025-06-04,B-1717,Welding,52,2
+2025-06-05,B-1718,Electrical,94,2
+2025-06-05,B-1719,Electrical,84,2
+2025-06-05,B-1720,Chassis Bend,66,0
+2025-06-06,B-1721,Paint Finish,65,3
+2025-06-06,B-1722,Chassis Bend,98,1
+2025-06-06,B-1723,Paint Finish,67,3
+2025-06-06,B-1724,Paint Finish,71,2
+2025-06-06,B-1725,Welding,58,3
+2025-06-07,B-1726,Assembly,97,2
+2025-06-07,B-1727,Hydraulic,42,0
+2025-06-07,B-1728,Chassis Bend,72,0
+2025-06-07,B-1729,Welding,66,2
+2025-06-08,B-1730,Chassis Bend,77,0
+2025-06-08,B-1731,Assembly,75,1
+2025-06-08,B-1732,Welding,98,3
+2025-06-08,B-1733,Electrical,74,1
+2025-06-08,B-1734,Assembly,64,1
+2025-06-09,B-1735,Paint Finish,90,4
+2025-06-09,B-1736,Hydraulic,83,1
+2025-06-09,B-1737,Welding,44,2
+2025-06-09,B-1738,Chassis Bend,99,1
+2025-06-09,B-1739,Paint Finish,49,1
+2025-06-10,B-1740,Welding,60,2
+2025-06-10,B-1741,Welding,87,5
+2025-06-10,B-1742,Chassis Bend,44,0
+2025-06-10,B-1743,Hydraulic,60,1
+2025-06-11,B-1744,Paint Finish,83,3
+2025-06-11,B-1745,Assembly,54,1
+2025-06-11,B-1746,Hydraulic,55,0
+2025-06-11,B-1747,Hydraulic,86,1
+2025-06-11,B-1748,Assembly,94,2
+2025-06-12,B-1749,Chassis Bend,66,0
+2025-06-12,B-1750,Chassis Bend,98,1
+2025-06-12,B-1751,Welding,50,2
+2025-06-12,B-1752,Hydraulic,77,1
+2025-06-13,B-1753,Electrical,60,1
+2025-06-13,B-1754,Paint Finish,85,3
+2025-06-13,B-1755,Welding,87,3
+2025-06-13,B-1756,Paint Finish,65,2
+2025-06-14,B-1757,Electrical,75,0
+2025-06-14,B-1758,Chassis Bend,76,1
+2025-06-14,B-1759,Hydraulic,80,0
+2025-06-14,B-1760,Chassis Bend,67,0
+2025-06-14,B-1761,Welding,92,3
+2025-06-14,B-1762,Assembly,96,1
+2025-06-15,B-1763,Assembly,68,1
+2025-06-15,B-1764,Electrical,67,1
+2025-06-15,B-1765,Hydraulic,68,1
+2025-06-15,B-1766,Electrical,81,1
+2025-06-16,B-1767,Paint Finish,85,3
+2025-06-16,B-1768,Assembly,92,3
+2025-06-16,B-1769,Paint Finish,49,1
+2025-06-16,B-1770,Hydraulic,93,2
+2025-06-17,B-1771,Chassis Bend,97,1
+2025-06-17,B-1772,Paint Finish,97,4
+2025-06-17,B-1773,Electrical,41,1
+2025-06-18,B-1774,Electrical,78,1
+2025-06-18,B-1775,Assembly,56,2
+2025-06-18,B-1776,Hydraulic,91,1
+2025-06-18,B-1777,Assembly,86,2
+2025-06-18,B-1778,Chassis Bend,50,0
+2025-06-18,B-1779,Paint Finish,84,3
+2025-06-19,B-1780,Assembly,49,1
+2025-06-19,B-1781,Assembly,75,2
+2025-06-19,B-1782,Welding,93,4
+2025-06-19,B-1783,Paint Finish,40,1
+2025-06-19,B-1784,Hydraulic,82,1
+2025-06-19,B-1785,Assembly,49,1
+2025-06-20,B-1786,Paint Finish,80,2
+2025-06-20,B-1787,Assembly,46,1
+2025-06-20,B-1788,Welding,51,2
+2025-06-20,B-1789,Paint Finish,76,3
+2025-06-20,B-1790,Electrical,46,1
+2025-06-21,B-1791,Electrical,75,1
+2025-06-21,B-1792,Assembly,99,1
+2025-06-21,B-1793,Electrical,93,1
+2025-06-22,B-1794,Paint Finish,55,1
+2025-06-22,B-1795,Assembly,44,0
+2025-06-22,B-1796,Hydraulic,82,0
+2025-06-23,B-1797,Electrical,75,1
+2025-06-23,B-1798,Hydraulic,91,1
+2025-06-23,B-1799,Welding,55,2
+2025-06-24,B-1800,Electrical,60,1
+2025-06-24,B-1801,Hydraulic,78,0
+2025-06-24,B-1802,Welding,60,3
+2025-06-24,B-1803,Assembly,70,2
+2025-06-25,B-1804,Hydraulic,88,1
+2025-06-25,B-1805,Chassis Bend,87,1
+2025-06-25,B-1806,Assembly,72,1
+2025-06-25,B-1807,Assembly,97,3
+2025-06-26,B-1808,Assembly,80,2
+2025-06-26,B-1809,Electrical,57,1
+2025-06-26,B-1810,Chassis Bend,46,0
+2025-06-26,B-1811,Hydraulic,74,1
+2025-06-26,B-1812,Paint Finish,81,3
+2025-06-27,B-1813,Paint Finish,84,3
+2025-06-27,B-1814,Electrical,72,1
+2025-06-27,B-1815,Chassis Bend,48,0
+2025-06-28,B-1816,Chassis Bend,89,0
+2025-06-28,B-1817,Paint Finish,45,1
+2025-06-28,B-1818,Electrical,68,1
+2025-06-29,B-1819,Electrical,88,2
+2025-06-29,B-1820,Chassis Bend,50,0
+2025-06-29,B-1821,Chassis Bend,89,0
+2025-06-30,B-1822,Paint Finish,84,4
+2025-06-30,B-1823,Paint Finish,59,2
+2025-06-30,B-1824,Chassis Bend,96,0
+2025-06-30,B-1825,Chassis Bend,94,1

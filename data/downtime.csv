@@ -1,0 +1,365 @@
+date,machine_id,machine_name,downtime_hours,failure_reason
+2025-01-01,M-102,Paint Booth,1.16,Mechanical Failure
+2025-01-01,M-104,Hydraulic Press,1.61,Lubrication Issue
+2025-01-01,M-202,Gear Cutting Machine,2.92,Part Replacement
+2025-01-01,M-204,Frame Jig Welder,4.41,Operator Error
+2025-01-02,M-101,Welding Robot,0.72,Overheating
+2025-01-02,M-201,Engine Test Bench,5.54,Software Glitch
+2025-01-02,M-203,Tyre Fitting Station,5.69,Operator Error
+2025-01-03,M-101,Welding Robot,2.33,Power Outage
+2025-01-03,M-104,Hydraulic Press,6.47,Overheating
+2025-01-03,M-205,Final QC Station,5.43,Electrical Fault
+2025-01-04,M-201,Engine Test Bench,2.67,Overheating
+2025-01-06,M-202,Gear Cutting Machine,4.9,Power Outage
+2025-01-07,M-105,Assembly Conveyor,3.06,Lubrication Issue
+2025-01-08,M-104,Hydraulic Press,1.97,Operator Error
+2025-01-08,M-201,Engine Test Bench,7.66,Overheating
+2025-01-08,M-203,Tyre Fitting Station,7.51,Software Glitch
+2025-01-08,M-204,Frame Jig Welder,1.75,Overheating
+2025-01-09,M-205,Final QC Station,1.86,Operator Error
+2025-01-10,M-103,CNC Lathe,4.75,Power Outage
+2025-01-10,M-203,Tyre Fitting Station,5.25,Operator Error
+2025-01-11,M-104,Hydraulic Press,3.21,Power Outage
+2025-01-12,M-104,Hydraulic Press,3.68,Lubrication Issue
+2025-01-12,M-105,Assembly Conveyor,6.03,Electrical Fault
+2025-01-12,M-203,Tyre Fitting Station,2.84,Scheduled Maintenance
+2025-01-13,M-201,Engine Test Bench,5.71,Scheduled Maintenance
+2025-01-13,M-205,Final QC Station,3.06,Scheduled Maintenance
+2025-01-15,M-105,Assembly Conveyor,5.3,Power Outage
+2025-01-15,M-204,Frame Jig Welder,3.0,Software Glitch
+2025-01-15,M-205,Final QC Station,3.34,Software Glitch
+2025-01-16,M-104,Hydraulic Press,4.72,Overheating
+2025-01-16,M-203,Tyre Fitting Station,3.57,Part Replacement
+2025-01-16,M-205,Final QC Station,2.76,Power Outage
+2025-01-17,M-105,Assembly Conveyor,7.94,Power Outage
+2025-01-17,M-204,Frame Jig Welder,2.43,Power Outage
+2025-01-18,M-101,Welding Robot,6.7,Software Glitch
+2025-01-18,M-102,Paint Booth,0.97,Overheating
+2025-01-18,M-201,Engine Test Bench,7.53,Part Replacement
+2025-01-18,M-204,Frame Jig Welder,7.57,Electrical Fault
+2025-01-19,M-202,Gear Cutting Machine,6.63,Scheduled Maintenance
+2025-01-20,M-101,Welding Robot,2.09,Part Replacement
+2025-01-20,M-103,CNC Lathe,1.65,Scheduled Maintenance
+2025-01-20,M-203,Tyre Fitting Station,6.97,Overheating
+2025-01-20,M-205,Final QC Station,7.24,Overheating
+2025-01-21,M-103,CNC Lathe,3.26,Power Outage
+2025-01-21,M-202,Gear Cutting Machine,6.33,Overheating
+2025-01-21,M-204,Frame Jig Welder,5.31,Electrical Fault
+2025-01-22,M-101,Welding Robot,0.96,Scheduled Maintenance
+2025-01-22,M-102,Paint Booth,2.09,Electrical Fault
+2025-01-22,M-103,CNC Lathe,5.71,Part Replacement
+2025-01-22,M-105,Assembly Conveyor,1.06,Scheduled Maintenance
+2025-01-22,M-201,Engine Test Bench,5.69,Mechanical Failure
+2025-01-23,M-105,Assembly Conveyor,7.15,Scheduled Maintenance
+2025-01-24,M-101,Welding Robot,3.62,Lubrication Issue
+2025-01-24,M-102,Paint Booth,2.45,Operator Error
+2025-01-24,M-103,CNC Lathe,4.51,Mechanical Failure
+2025-01-24,M-203,Tyre Fitting Station,0.82,Mechanical Failure
+2025-01-24,M-204,Frame Jig Welder,4.61,Lubrication Issue
+2025-01-25,M-101,Welding Robot,4.16,Overheating
+2025-01-25,M-205,Final QC Station,1.27,Power Outage
+2025-01-26,M-201,Engine Test Bench,7.26,Lubrication Issue
+2025-01-27,M-105,Assembly Conveyor,7.91,Operator Error
+2025-01-27,M-202,Gear Cutting Machine,1.14,Mechanical Failure
+2025-01-27,M-203,Tyre Fitting Station,1.03,Power Outage
+2025-01-27,M-204,Frame Jig Welder,4.31,Power Outage
+2025-01-28,M-201,Engine Test Bench,1.24,Software Glitch
+2025-01-28,M-204,Frame Jig Welder,1.12,Mechanical Failure
+2025-01-29,M-105,Assembly Conveyor,5.11,Part Replacement
+2025-01-29,M-203,Tyre Fitting Station,7.76,Lubrication Issue
+2025-01-29,M-204,Frame Jig Welder,4.06,Electrical Fault
+2025-01-30,M-105,Assembly Conveyor,3.04,Power Outage
+2025-01-30,M-202,Gear Cutting Machine,3.32,Part Replacement
+2025-01-30,M-203,Tyre Fitting Station,2.55,Overheating
+2025-01-30,M-204,Frame Jig Welder,1.98,Mechanical Failure
+2025-02-01,M-103,CNC Lathe,4.59,Part Replacement
+2025-02-01,M-105,Assembly Conveyor,1.74,Lubrication Issue
+2025-02-03,M-101,Welding Robot,3.96,Power Outage
+2025-02-03,M-102,Paint Booth,5.95,Mechanical Failure
+2025-02-04,M-203,Tyre Fitting Station,6.12,Lubrication Issue
+2025-02-05,M-101,Welding Robot,2.79,Power Outage
+2025-02-05,M-103,CNC Lathe,3.39,Overheating
+2025-02-05,M-205,Final QC Station,5.15,Overheating
+2025-02-06,M-202,Gear Cutting Machine,2.19,Overheating
+2025-02-07,M-105,Assembly Conveyor,0.94,Software Glitch
+2025-02-07,M-205,Final QC Station,6.02,Mechanical Failure
+2025-02-08,M-101,Welding Robot,2.15,Part Replacement
+2025-02-08,M-202,Gear Cutting Machine,3.57,Operator Error
+2025-02-09,M-103,CNC Lathe,0.68,Software Glitch
+2025-02-10,M-102,Paint Booth,6.52,Lubrication Issue
+2025-02-10,M-105,Assembly Conveyor,7.28,Scheduled Maintenance
+2025-02-10,M-204,Frame Jig Welder,5.08,Part Replacement
+2025-02-11,M-103,CNC Lathe,0.93,Software Glitch
+2025-02-12,M-102,Paint Booth,4.16,Power Outage
+2025-02-12,M-103,CNC Lathe,5.15,Part Replacement
+2025-02-12,M-202,Gear Cutting Machine,2.28,Power Outage
+2025-02-12,M-204,Frame Jig Welder,7.12,Lubrication Issue
+2025-02-12,M-205,Final QC Station,3.64,Part Replacement
+2025-02-13,M-103,CNC Lathe,5.94,Lubrication Issue
+2025-02-13,M-204,Frame Jig Welder,1.63,Overheating
+2025-02-14,M-101,Welding Robot,5.63,Mechanical Failure
+2025-02-14,M-103,CNC Lathe,6.95,Part Replacement
+2025-02-14,M-205,Final QC Station,5.48,Part Replacement
+2025-02-15,M-201,Engine Test Bench,4.34,Scheduled Maintenance
+2025-02-15,M-202,Gear Cutting Machine,6.4,Operator Error
+2025-02-16,M-102,Paint Booth,1.45,Software Glitch
+2025-02-16,M-103,CNC Lathe,2.42,Part Replacement
+2025-02-16,M-203,Tyre Fitting Station,3.08,Mechanical Failure
+2025-02-17,M-104,Hydraulic Press,3.81,Power Outage
+2025-02-17,M-201,Engine Test Bench,3.18,Part Replacement
+2025-02-18,M-103,CNC Lathe,5.72,Electrical Fault
+2025-02-18,M-204,Frame Jig Welder,2.02,Power Outage
+2025-02-19,M-102,Paint Booth,3.8,Software Glitch
+2025-02-19,M-105,Assembly Conveyor,6.05,Operator Error
+2025-02-20,M-101,Welding Robot,7.11,Operator Error
+2025-02-20,M-102,Paint Booth,5.65,Scheduled Maintenance
+2025-02-20,M-201,Engine Test Bench,5.99,Part Replacement
+2025-02-21,M-203,Tyre Fitting Station,5.84,Power Outage
+2025-02-21,M-204,Frame Jig Welder,5.89,Scheduled Maintenance
+2025-02-21,M-205,Final QC Station,3.11,Electrical Fault
+2025-02-22,M-204,Frame Jig Welder,5.57,Electrical Fault
+2025-02-23,M-101,Welding Robot,5.61,Software Glitch
+2025-02-23,M-204,Frame Jig Welder,2.09,Scheduled Maintenance
+2025-02-24,M-201,Engine Test Bench,7.24,Scheduled Maintenance
+2025-02-24,M-205,Final QC Station,3.85,Software Glitch
+2025-02-25,M-103,CNC Lathe,3.6,Overheating
+2025-02-25,M-104,Hydraulic Press,3.66,Software Glitch
+2025-02-26,M-101,Welding Robot,7.72,Part Replacement
+2025-02-26,M-201,Engine Test Bench,5.78,Overheating
+2025-02-26,M-202,Gear Cutting Machine,2.31,Mechanical Failure
+2025-02-26,M-204,Frame Jig Welder,4.99,Scheduled Maintenance
+2025-02-27,M-103,CNC Lathe,7.08,Electrical Fault
+2025-02-27,M-203,Tyre Fitting Station,2.3,Mechanical Failure
+2025-02-27,M-204,Frame Jig Welder,3.72,Electrical Fault
+2025-02-28,M-202,Gear Cutting Machine,7.01,Electrical Fault
+2025-03-02,M-102,Paint Booth,4.34,Overheating
+2025-03-03,M-101,Welding Robot,2.41,Mechanical Failure
+2025-03-03,M-102,Paint Booth,5.03,Power Outage
+2025-03-04,M-104,Hydraulic Press,6.75,Overheating
+2025-03-04,M-105,Assembly Conveyor,3.04,Lubrication Issue
+2025-03-04,M-204,Frame Jig Welder,2.58,Power Outage
+2025-03-04,M-205,Final QC Station,5.13,Power Outage
+2025-03-05,M-104,Hydraulic Press,5.57,Scheduled Maintenance
+2025-03-05,M-202,Gear Cutting Machine,3.42,Scheduled Maintenance
+2025-03-06,M-201,Engine Test Bench,5.27,Operator Error
+2025-03-06,M-204,Frame Jig Welder,7.04,Electrical Fault
+2025-03-06,M-205,Final QC Station,3.38,Overheating
+2025-03-07,M-102,Paint Booth,3.64,Overheating
+2025-03-08,M-103,CNC Lathe,1.37,Operator Error
+2025-03-08,M-201,Engine Test Bench,7.27,Software Glitch
+2025-03-09,M-103,CNC Lathe,3.5,Lubrication Issue
+2025-03-09,M-104,Hydraulic Press,4.69,Part Replacement
+2025-03-11,M-202,Gear Cutting Machine,3.73,Overheating
+2025-03-11,M-203,Tyre Fitting Station,6.21,Overheating
+2025-03-11,M-204,Frame Jig Welder,4.38,Electrical Fault
+2025-03-12,M-102,Paint Booth,3.57,Mechanical Failure
+2025-03-12,M-103,CNC Lathe,6.85,Power Outage
+2025-03-12,M-204,Frame Jig Welder,4.14,Power Outage
+2025-03-13,M-102,Paint Booth,1.24,Software Glitch
+2025-03-13,M-202,Gear Cutting Machine,4.16,Lubrication Issue
+2025-03-14,M-105,Assembly Conveyor,5.05,Overheating
+2025-03-14,M-201,Engine Test Bench,7.78,Software Glitch
+2025-03-14,M-203,Tyre Fitting Station,4.65,Electrical Fault
+2025-03-14,M-204,Frame Jig Welder,2.35,Operator Error
+2025-03-15,M-104,Hydraulic Press,3.07,Lubrication Issue
+2025-03-15,M-204,Frame Jig Welder,3.83,Electrical Fault
+2025-03-16,M-204,Frame Jig Welder,4.07,Overheating
+2025-03-17,M-101,Welding Robot,4.95,Electrical Fault
+2025-03-17,M-105,Assembly Conveyor,6.43,Lubrication Issue
+2025-03-17,M-205,Final QC Station,3.97,Overheating
+2025-03-19,M-204,Frame Jig Welder,6.9,Mechanical Failure
+2025-03-20,M-102,Paint Booth,2.84,Scheduled Maintenance
+2025-03-20,M-202,Gear Cutting Machine,4.08,Software Glitch
+2025-03-20,M-205,Final QC Station,2.75,Electrical Fault
+2025-03-21,M-203,Tyre Fitting Station,0.52,Scheduled Maintenance
+2025-03-22,M-102,Paint Booth,6.15,Lubrication Issue
+2025-03-22,M-202,Gear Cutting Machine,3.49,Electrical Fault
+2025-03-22,M-203,Tyre Fitting Station,3.56,Software Glitch
+2025-03-22,M-204,Frame Jig Welder,4.62,Electrical Fault
+2025-03-22,M-205,Final QC Station,1.26,Software Glitch
+2025-03-23,M-102,Paint Booth,4.25,Software Glitch
+2025-03-23,M-103,CNC Lathe,1.05,Power Outage
+2025-03-24,M-204,Frame Jig Welder,7.16,Operator Error
+2025-03-25,M-204,Frame Jig Welder,4.72,Overheating
+2025-03-25,M-205,Final QC Station,6.32,Electrical Fault
+2025-03-26,M-102,Paint Booth,7.11,Power Outage
+2025-03-26,M-104,Hydraulic Press,6.11,Part Replacement
+2025-03-26,M-105,Assembly Conveyor,4.33,Electrical Fault
+2025-03-26,M-203,Tyre Fitting Station,6.8,Part Replacement
+2025-03-26,M-204,Frame Jig Welder,7.55,Part Replacement
+2025-03-27,M-205,Final QC Station,5.65,Mechanical Failure
+2025-03-28,M-104,Hydraulic Press,2.41,Lubrication Issue
+2025-03-28,M-204,Frame Jig Welder,1.29,Scheduled Maintenance
+2025-03-29,M-102,Paint Booth,4.24,Operator Error
+2025-03-29,M-204,Frame Jig Welder,6.26,Electrical Fault
+2025-03-30,M-204,Frame Jig Welder,3.46,Power Outage
+2025-03-31,M-205,Final QC Station,1.34,Lubrication Issue
+2025-04-01,M-103,CNC Lathe,3.34,Power Outage
+2025-04-01,M-202,Gear Cutting Machine,6.02,Software Glitch
+2025-04-01,M-205,Final QC Station,3.98,Overheating
+2025-04-02,M-101,Welding Robot,3.48,Mechanical Failure
+2025-04-02,M-202,Gear Cutting Machine,0.63,Part Replacement
+2025-04-02,M-203,Tyre Fitting Station,2.49,Lubrication Issue
+2025-04-02,M-204,Frame Jig Welder,6.04,Operator Error
+2025-04-03,M-102,Paint Booth,2.75,Overheating
+2025-04-03,M-204,Frame Jig Welder,2.05,Overheating
+2025-04-04,M-105,Assembly Conveyor,5.54,Overheating
+2025-04-05,M-102,Paint Booth,3.24,Operator Error
+2025-04-05,M-103,CNC Lathe,5.17,Scheduled Maintenance
+2025-04-05,M-104,Hydraulic Press,6.58,Power Outage
+2025-04-05,M-201,Engine Test Bench,5.32,Mechanical Failure
+2025-04-05,M-204,Frame Jig Welder,4.02,Part Replacement
+2025-04-06,M-105,Assembly Conveyor,3.62,Software Glitch
+2025-04-06,M-205,Final QC Station,2.56,Software Glitch
+2025-04-07,M-205,Final QC Station,7.96,Electrical Fault
+2025-04-08,M-102,Paint Booth,7.7,Overheating
+2025-04-09,M-101,Welding Robot,5.17,Software Glitch
+2025-04-09,M-102,Paint Booth,6.44,Electrical Fault
+2025-04-11,M-103,CNC Lathe,6.56,Power Outage
+2025-04-11,M-201,Engine Test Bench,3.72,Part Replacement
+2025-04-11,M-204,Frame Jig Welder,7.26,Software Glitch
+2025-04-12,M-103,CNC Lathe,6.21,Mechanical Failure
+2025-04-12,M-105,Assembly Conveyor,0.74,Scheduled Maintenance
+2025-04-13,M-202,Gear Cutting Machine,4.29,Part Replacement
+2025-04-13,M-203,Tyre Fitting Station,0.77,Mechanical Failure
+2025-04-13,M-204,Frame Jig Welder,5.6,Part Replacement
+2025-04-16,M-101,Welding Robot,1.02,Scheduled Maintenance
+2025-04-16,M-205,Final QC Station,7.07,Operator Error
+2025-04-17,M-101,Welding Robot,2.68,Lubrication Issue
+2025-04-17,M-201,Engine Test Bench,3.22,Part Replacement
+2025-04-17,M-204,Frame Jig Welder,2.78,Scheduled Maintenance
+2025-04-18,M-101,Welding Robot,1.93,Software Glitch
+2025-04-18,M-204,Frame Jig Welder,2.54,Part Replacement
+2025-04-19,M-203,Tyre Fitting Station,4.58,Electrical Fault
+2025-04-20,M-102,Paint Booth,2.49,Overheating
+2025-04-20,M-105,Assembly Conveyor,4.7,Mechanical Failure
+2025-04-23,M-101,Welding Robot,6.4,Overheating
+2025-04-23,M-103,CNC Lathe,6.79,Power Outage
+2025-04-23,M-202,Gear Cutting Machine,4.69,Scheduled Maintenance
+2025-04-24,M-104,Hydraulic Press,7.71,Scheduled Maintenance
+2025-04-25,M-104,Hydraulic Press,2.85,Operator Error
+2025-04-25,M-203,Tyre Fitting Station,5.56,Mechanical Failure
+2025-04-26,M-202,Gear Cutting Machine,6.38,Electrical Fault
+2025-04-27,M-101,Welding Robot,3.3,Overheating
+2025-04-27,M-105,Assembly Conveyor,6.36,Software Glitch
+2025-04-28,M-101,Welding Robot,3.88,Mechanical Failure
+2025-04-28,M-102,Paint Booth,4.61,Part Replacement
+2025-04-28,M-204,Frame Jig Welder,4.12,Electrical Fault
+2025-04-29,M-104,Hydraulic Press,1.07,Software Glitch
+2025-04-29,M-105,Assembly Conveyor,3.73,Overheating
+2025-04-29,M-204,Frame Jig Welder,0.61,Scheduled Maintenance
+2025-04-30,M-202,Gear Cutting Machine,1.81,Scheduled Maintenance
+2025-04-30,M-203,Tyre Fitting Station,1.66,Software Glitch
+2025-04-30,M-205,Final QC Station,6.29,Overheating
+2025-05-01,M-104,Hydraulic Press,4.87,Mechanical Failure
+2025-05-02,M-202,Gear Cutting Machine,6.55,Overheating
+2025-05-02,M-205,Final QC Station,4.92,Mechanical Failure
+2025-05-03,M-202,Gear Cutting Machine,7.34,Mechanical Failure
+2025-05-03,M-204,Frame Jig Welder,2.36,Power Outage
+2025-05-04,M-102,Paint Booth,4.98,Electrical Fault
+2025-05-05,M-204,Frame Jig Welder,6.99,Mechanical Failure
+2025-05-07,M-101,Welding Robot,6.69,Software Glitch
+2025-05-07,M-203,Tyre Fitting Station,2.08,Mechanical Failure
+2025-05-08,M-103,CNC Lathe,1.7,Lubrication Issue
+2025-05-09,M-101,Welding Robot,7.43,Power Outage
+2025-05-09,M-105,Assembly Conveyor,7.04,Operator Error
+2025-05-10,M-102,Paint Booth,2.89,Part Replacement
+2025-05-10,M-103,CNC Lathe,6.72,Operator Error
+2025-05-11,M-102,Paint Booth,5.55,Overheating
+2025-05-11,M-104,Hydraulic Press,1.74,Power Outage
+2025-05-12,M-104,Hydraulic Press,5.26,Scheduled Maintenance
+2025-05-12,M-204,Frame Jig Welder,3.43,Scheduled Maintenance
+2025-05-14,M-104,Hydraulic Press,7.59,Mechanical Failure
+2025-05-14,M-205,Final QC Station,6.24,Scheduled Maintenance
+2025-05-15,M-104,Hydraulic Press,6.45,Part Replacement
+2025-05-16,M-202,Gear Cutting Machine,2.64,Operator Error
+2025-05-16,M-204,Frame Jig Welder,6.91,Scheduled Maintenance
+2025-05-16,M-205,Final QC Station,3.57,Part Replacement
+2025-05-17,M-104,Hydraulic Press,7.08,Part Replacement
+2025-05-18,M-102,Paint Booth,7.57,Scheduled Maintenance
+2025-05-18,M-201,Engine Test Bench,3.27,Overheating
+2025-05-18,M-202,Gear Cutting Machine,3.12,Electrical Fault
+2025-05-18,M-205,Final QC Station,6.53,Power Outage
+2025-05-19,M-102,Paint Booth,6.25,Lubrication Issue
+2025-05-19,M-202,Gear Cutting Machine,2.05,Operator Error
+2025-05-19,M-204,Frame Jig Welder,3.43,Mechanical Failure
+2025-05-21,M-102,Paint Booth,5.0,Electrical Fault
+2025-05-21,M-202,Gear Cutting Machine,5.72,Scheduled Maintenance
+2025-05-23,M-203,Tyre Fitting Station,5.74,Mechanical Failure
+2025-05-23,M-205,Final QC Station,2.45,Software Glitch
+2025-05-25,M-103,CNC Lathe,6.11,Mechanical Failure
+2025-05-25,M-105,Assembly Conveyor,1.21,Overheating
+2025-05-25,M-205,Final QC Station,3.99,Mechanical Failure
+2025-05-26,M-105,Assembly Conveyor,1.1,Lubrication Issue
+2025-05-26,M-202,Gear Cutting Machine,6.23,Electrical Fault
+2025-05-26,M-204,Frame Jig Welder,1.49,Scheduled Maintenance
+2025-05-27,M-104,Hydraulic Press,5.29,Scheduled Maintenance
+2025-05-29,M-101,Welding Robot,3.91,Electrical Fault
+2025-05-29,M-104,Hydraulic Press,7.44,Lubrication Issue
+2025-05-29,M-105,Assembly Conveyor,5.33,Part Replacement
+2025-05-29,M-203,Tyre Fitting Station,5.27,Overheating
+2025-05-30,M-101,Welding Robot,4.85,Mechanical Failure
+2025-05-30,M-103,CNC Lathe,0.64,Mechanical Failure
+2025-05-31,M-102,Paint Booth,4.79,Software Glitch
+2025-05-31,M-104,Hydraulic Press,6.05,Power Outage
+2025-05-31,M-202,Gear Cutting Machine,2.23,Mechanical Failure
+2025-06-01,M-102,Paint Booth,6.97,Power Outage
+2025-06-01,M-203,Tyre Fitting Station,7.23,Operator Error
+2025-06-02,M-102,Paint Booth,3.11,Lubrication Issue
+2025-06-02,M-202,Gear Cutting Machine,3.39,Electrical Fault
+2025-06-02,M-204,Frame Jig Welder,4.06,Electrical Fault
+2025-06-03,M-101,Welding Robot,1.76,Lubrication Issue
+2025-06-03,M-104,Hydraulic Press,1.36,Power Outage
+2025-06-03,M-105,Assembly Conveyor,2.05,Power Outage
+2025-06-03,M-202,Gear Cutting Machine,6.7,Mechanical Failure
+2025-06-03,M-204,Frame Jig Welder,7.82,Software Glitch
+2025-06-04,M-102,Paint Booth,7.9,Power Outage
+2025-06-04,M-103,CNC Lathe,4.13,Operator Error
+2025-06-04,M-201,Engine Test Bench,4.09,Power Outage
+2025-06-04,M-204,Frame Jig Welder,1.81,Operator Error
+2025-06-04,M-205,Final QC Station,3.95,Part Replacement
+2025-06-05,M-204,Frame Jig Welder,0.84,Operator Error
+2025-06-07,M-201,Engine Test Bench,1.97,Mechanical Failure
+2025-06-08,M-202,Gear Cutting Machine,6.91,Lubrication Issue
+2025-06-08,M-204,Frame Jig Welder,1.87,Electrical Fault
+2025-06-09,M-204,Frame Jig Welder,5.97,Lubrication Issue
+2025-06-09,M-205,Final QC Station,5.55,Part Replacement
+2025-06-10,M-203,Tyre Fitting Station,3.32,Mechanical Failure
+2025-06-10,M-204,Frame Jig Welder,3.94,Mechanical Failure
+2025-06-11,M-203,Tyre Fitting Station,6.29,Operator Error
+2025-06-12,M-201,Engine Test Bench,0.73,Lubrication Issue
+2025-06-12,M-202,Gear Cutting Machine,5.35,Scheduled Maintenance
+2025-06-13,M-102,Paint Booth,0.76,Mechanical Failure
+2025-06-13,M-204,Frame Jig Welder,3.99,Part Replacement
+2025-06-14,M-102,Paint Booth,3.35,Power Outage
+2025-06-14,M-104,Hydraulic Press,4.76,Mechanical Failure
+2025-06-15,M-104,Hydraulic Press,2.62,Scheduled Maintenance
+2025-06-15,M-201,Engine Test Bench,7.71,Power Outage
+2025-06-16,M-204,Frame Jig Welder,5.87,Part Replacement
+2025-06-17,M-104,Hydraulic Press,2.85,Mechanical Failure
+2025-06-17,M-105,Assembly Conveyor,7.94,Mechanical Failure
+2025-06-17,M-205,Final QC Station,1.19,Power Outage
+2025-06-18,M-102,Paint Booth,7.76,Part Replacement
+2025-06-18,M-105,Assembly Conveyor,0.95,Part Replacement
+2025-06-19,M-102,Paint Booth,0.55,Part Replacement
+2025-06-19,M-204,Frame Jig Welder,5.68,Mechanical Failure
+2025-06-20,M-201,Engine Test Bench,4.14,Overheating
+2025-06-20,M-204,Frame Jig Welder,4.97,Part Replacement
+2025-06-20,M-205,Final QC Station,1.37,Lubrication Issue
+2025-06-21,M-102,Paint Booth,2.13,Operator Error
+2025-06-22,M-101,Welding Robot,6.7,Lubrication Issue
+2025-06-22,M-102,Paint Booth,1.07,Lubrication Issue
+2025-06-22,M-103,CNC Lathe,7.85,Lubrication Issue
+2025-06-22,M-104,Hydraulic Press,4.96,Mechanical Failure
+2025-06-23,M-201,Engine Test Bench,6.37,Power Outage
+2025-06-23,M-203,Tyre Fitting Station,0.9,Mechanical Failure
+2025-06-25,M-102,Paint Booth,1.14,Mechanical Failure
+2025-06-25,M-202,Gear Cutting Machine,4.82,Mechanical Failure
+2025-06-25,M-204,Frame Jig Welder,0.63,Lubrication Issue
+2025-06-26,M-103,CNC Lathe,4.07,Overheating
+2025-06-27,M-104,Hydraulic Press,5.7,Scheduled Maintenance
+2025-06-28,M-103,CNC Lathe,3.16,Software Glitch
+2025-06-28,M-201,Engine Test Bench,3.46,Overheating
+2025-06-28,M-203,Tyre Fitting Station,7.3,Overheating
+2025-06-28,M-205,Final QC Station,7.09,Scheduled Maintenance
+2025-06-30,M-203,Tyre Fitting Station,6.75,Software Glitch

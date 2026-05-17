@@ -1,0 +1,1449 @@
+date,component,stock_level,reorder_point,consumed_units
+2025-01-01,Engine Block,485,100,15
+2025-01-01,Tractor Tyres,778,150,22
+2025-01-01,Chassis Frame,287,60,13
+2025-01-01,Hydraulic Fluid,577,120,23
+2025-01-01,Gear Assembly,381,80,19
+2025-01-01,Bolt & Fasteners,1928,400,72
+2025-01-01,Electrical Wiring,340,70,10
+2025-01-01,Fuel Tank,239,50,11
+2025-01-02,Engine Block,467,100,18
+2025-01-02,Tractor Tyres,754,150,24
+2025-01-02,Chassis Frame,273,60,14
+2025-01-02,Hydraulic Fluid,559,120,18
+2025-01-02,Gear Assembly,369,80,12
+2025-01-02,Bolt & Fasteners,1868,400,60
+2025-01-02,Electrical Wiring,327,70,13
+2025-01-02,Fuel Tank,230,50,9
+2025-01-03,Engine Block,449,100,18
+2025-01-03,Tractor Tyres,721,150,33
+2025-01-03,Chassis Frame,259,60,14
+2025-01-03,Hydraulic Fluid,542,120,17
+2025-01-03,Gear Assembly,359,80,10
+2025-01-03,Bolt & Fasteners,1812,400,56
+2025-01-03,Electrical Wiring,316,70,11
+2025-01-03,Fuel Tank,220,50,10
+2025-01-04,Engine Block,429,100,20
+2025-01-04,Tractor Tyres,686,150,35
+2025-01-04,Chassis Frame,249,60,10
+2025-01-04,Hydraulic Fluid,523,120,19
+2025-01-04,Gear Assembly,345,80,14
+2025-01-04,Bolt & Fasteners,1753,400,59
+2025-01-04,Electrical Wiring,302,70,14
+2025-01-04,Fuel Tank,208,50,12
+2025-01-05,Engine Block,413,100,16
+2025-01-05,Tractor Tyres,652,150,34
+2025-01-05,Chassis Frame,237,60,12
+2025-01-05,Hydraulic Fluid,506,120,17
+2025-01-05,Gear Assembly,330,80,15
+2025-01-05,Bolt & Fasteners,1683,400,70
+2025-01-05,Electrical Wiring,292,70,10
+2025-01-05,Fuel Tank,198,50,10
+2025-01-06,Engine Block,392,100,21
+2025-01-06,Tractor Tyres,625,150,27
+2025-01-06,Chassis Frame,226,60,11
+2025-01-06,Hydraulic Fluid,479,120,27
+2025-01-06,Gear Assembly,313,80,17
+2025-01-06,Bolt & Fasteners,1593,400,90
+2025-01-06,Electrical Wiring,281,70,11
+2025-01-06,Fuel Tank,186,50,12
+2025-01-07,Engine Block,378,100,14
+2025-01-07,Tractor Tyres,593,150,32
+2025-01-07,Chassis Frame,218,60,8
+2025-01-07,Hydraulic Fluid,456,120,23
+2025-01-07,Gear Assembly,301,80,12
+2025-01-07,Bolt & Fasteners,1516,400,77
+2025-01-07,Electrical Wiring,269,70,12
+2025-01-07,Fuel Tank,178,50,8
+2025-01-08,Engine Block,359,100,19
+2025-01-08,Tractor Tyres,557,150,36
+2025-01-08,Chassis Frame,203,60,15
+2025-01-08,Hydraulic Fluid,439,120,17
+2025-01-08,Gear Assembly,285,80,16
+2025-01-08,Bolt & Fasteners,1429,400,87
+2025-01-08,Electrical Wiring,257,70,12
+2025-01-08,Fuel Tank,171,50,7
+2025-01-09,Engine Block,339,100,20
+2025-01-09,Tractor Tyres,519,150,38
+2025-01-09,Chassis Frame,191,60,12
+2025-01-09,Hydraulic Fluid,418,120,21
+2025-01-09,Gear Assembly,270,80,15
+2025-01-09,Bolt & Fasteners,1364,400,65
+2025-01-09,Electrical Wiring,241,70,16
+2025-01-09,Fuel Tank,160,50,11
+2025-01-10,Engine Block,656,100,14
+2025-01-10,Tractor Tyres,1049,150,25
+2025-01-10,Chassis Frame,316,60,11
+2025-01-10,Hydraulic Fluid,717,120,20
+2025-01-10,Gear Assembly,488,80,11
+2025-01-10,Bolt & Fasteners,2523,400,84
+2025-01-10,Electrical Wiring,427,70,10
+2025-01-10,Fuel Tank,305,50,7
+2025-01-11,Engine Block,643,100,13
+2025-01-11,Tractor Tyres,1012,150,37
+2025-01-11,Chassis Frame,303,60,13
+2025-01-11,Hydraulic Fluid,695,120,22
+2025-01-11,Gear Assembly,474,80,14
+2025-01-11,Bolt & Fasteners,2461,400,62
+2025-01-11,Electrical Wiring,415,70,12
+2025-01-11,Fuel Tank,293,50,12
+2025-01-12,Engine Block,621,100,22
+2025-01-12,Tractor Tyres,991,150,21
+2025-01-12,Chassis Frame,291,60,12
+2025-01-12,Hydraulic Fluid,671,120,24
+2025-01-12,Gear Assembly,458,80,16
+2025-01-12,Bolt & Fasteners,2402,400,59
+2025-01-12,Electrical Wiring,404,70,11
+2025-01-12,Fuel Tank,285,50,8
+2025-01-13,Engine Block,600,100,21
+2025-01-13,Tractor Tyres,962,150,29
+2025-01-13,Chassis Frame,280,60,11
+2025-01-13,Hydraulic Fluid,644,120,27
+2025-01-13,Gear Assembly,442,80,16
+2025-01-13,Bolt & Fasteners,2303,400,99
+2025-01-13,Electrical Wiring,391,70,13
+2025-01-13,Fuel Tank,278,50,7
+2025-01-14,Engine Block,578,100,22
+2025-01-14,Tractor Tyres,933,150,29
+2025-01-14,Chassis Frame,271,60,9
+2025-01-14,Hydraulic Fluid,625,120,19
+2025-01-14,Gear Assembly,432,80,10
+2025-01-14,Bolt & Fasteners,2225,400,78
+2025-01-14,Electrical Wiring,375,70,16
+2025-01-14,Fuel Tank,266,50,12
+2025-01-15,Engine Block,556,100,22
+2025-01-15,Tractor Tyres,910,150,23
+2025-01-15,Chassis Frame,260,60,11
+2025-01-15,Hydraulic Fluid,610,120,15
+2025-01-15,Gear Assembly,414,80,18
+2025-01-15,Bolt & Fasteners,2152,400,73
+2025-01-15,Electrical Wiring,360,70,15
+2025-01-15,Fuel Tank,255,50,11
+2025-01-16,Engine Block,539,100,17
+2025-01-16,Tractor Tyres,884,150,26
+2025-01-16,Chassis Frame,245,60,15
+2025-01-16,Hydraulic Fluid,582,120,28
+2025-01-16,Gear Assembly,401,80,13
+2025-01-16,Bolt & Fasteners,2073,400,79
+2025-01-16,Electrical Wiring,343,70,17
+2025-01-16,Fuel Tank,248,50,7
+2025-01-17,Engine Block,522,100,17
+2025-01-17,Tractor Tyres,862,150,22
+2025-01-17,Chassis Frame,233,60,12
+2025-01-17,Hydraulic Fluid,567,120,15
+2025-01-17,Gear Assembly,387,80,14
+2025-01-17,Bolt & Fasteners,2007,400,66
+2025-01-17,Electrical Wiring,329,70,14
+2025-01-17,Fuel Tank,236,50,12
+2025-01-18,Engine Block,501,100,21
+2025-01-18,Tractor Tyres,826,150,36
+2025-01-18,Chassis Frame,221,60,12
+2025-01-18,Hydraulic Fluid,552,120,15
+2025-01-18,Gear Assembly,375,80,12
+2025-01-18,Bolt & Fasteners,1907,400,100
+2025-01-18,Electrical Wiring,317,70,12
+2025-01-18,Fuel Tank,229,50,7
+2025-01-19,Engine Block,481,100,20
+2025-01-19,Tractor Tyres,800,150,26
+2025-01-19,Chassis Frame,211,60,10
+2025-01-19,Hydraulic Fluid,524,120,28
+2025-01-19,Gear Assembly,357,80,18
+2025-01-19,Bolt & Fasteners,1832,400,75
+2025-01-19,Electrical Wiring,299,70,18
+2025-01-19,Fuel Tank,219,50,10
+2025-01-20,Engine Block,665,100,20
+2025-01-20,Tractor Tyres,1248,150,23
+2025-01-20,Chassis Frame,373,60,14
+2025-01-20,Hydraulic Fluid,767,120,17
+2025-01-20,Gear Assembly,515,80,18
+2025-01-20,Bolt & Fasteners,2574,400,80
+2025-01-20,Electrical Wiring,499,70,10
+2025-01-20,Fuel Tank,333,50,11
+2025-01-21,Engine Block,651,100,14
+2025-01-21,Tractor Tyres,1213,150,35
+2025-01-21,Chassis Frame,364,60,9
+2025-01-21,Hydraulic Fluid,745,120,22
+2025-01-21,Gear Assembly,496,80,19
+2025-01-21,Bolt & Fasteners,2511,400,63
+2025-01-21,Electrical Wiring,482,70,17
+2025-01-21,Fuel Tank,325,50,8
+2025-01-22,Engine Block,633,100,18
+2025-01-22,Tractor Tyres,1186,150,27
+2025-01-22,Chassis Frame,349,60,15
+2025-01-22,Hydraulic Fluid,726,120,19
+2025-01-22,Gear Assembly,482,80,14
+2025-01-22,Bolt & Fasteners,2408,400,103
+2025-01-22,Electrical Wiring,468,70,14
+2025-01-22,Fuel Tank,315,50,10
+2025-01-23,Engine Block,618,100,15
+2025-01-23,Tractor Tyres,1153,150,33
+2025-01-23,Chassis Frame,341,60,8
+2025-01-23,Hydraulic Fluid,710,120,16
+2025-01-23,Gear Assembly,467,80,15
+2025-01-23,Bolt & Fasteners,2336,400,72
+2025-01-23,Electrical Wiring,451,70,17
+2025-01-23,Fuel Tank,303,50,12
+2025-01-24,Engine Block,598,100,20
+2025-01-24,Tractor Tyres,1118,150,35
+2025-01-24,Chassis Frame,328,60,13
+2025-01-24,Hydraulic Fluid,693,120,17
+2025-01-24,Gear Assembly,450,80,17
+2025-01-24,Bolt & Fasteners,2270,400,66
+2025-01-24,Electrical Wiring,439,70,12
+2025-01-24,Fuel Tank,292,50,11
+2025-01-25,Engine Block,580,100,18
+2025-01-25,Tractor Tyres,1082,150,36
+2025-01-25,Chassis Frame,319,60,9
+2025-01-25,Hydraulic Fluid,670,120,23
+2025-01-25,Gear Assembly,439,80,11
+2025-01-25,Bolt & Fasteners,2184,400,86
+2025-01-25,Electrical Wiring,423,70,16
+2025-01-25,Fuel Tank,282,50,10
+2025-01-26,Engine Block,565,100,15
+2025-01-26,Tractor Tyres,1061,150,21
+2025-01-26,Chassis Frame,310,60,9
+2025-01-26,Hydraulic Fluid,647,120,23
+2025-01-26,Gear Assembly,421,80,18
+2025-01-26,Bolt & Fasteners,2119,400,65
+2025-01-26,Electrical Wiring,408,70,15
+2025-01-26,Fuel Tank,270,50,12
+2025-01-27,Engine Block,547,100,18
+2025-01-27,Tractor Tyres,1028,150,33
+2025-01-27,Chassis Frame,296,60,14
+2025-01-27,Hydraulic Fluid,629,120,18
+2025-01-27,Gear Assembly,408,80,13
+2025-01-27,Bolt & Fasteners,2063,400,56
+2025-01-27,Electrical Wiring,391,70,17
+2025-01-27,Fuel Tank,258,50,12
+2025-01-28,Engine Block,527,100,20
+2025-01-28,Tractor Tyres,1006,150,22
+2025-01-28,Chassis Frame,285,60,11
+2025-01-28,Hydraulic Fluid,613,120,16
+2025-01-28,Gear Assembly,398,80,10
+2025-01-28,Bolt & Fasteners,1978,400,85
+2025-01-28,Electrical Wiring,374,70,17
+2025-01-28,Fuel Tank,246,50,12
+2025-01-29,Engine Block,507,100,20
+2025-01-29,Tractor Tyres,984,150,22
+2025-01-29,Chassis Frame,275,60,10
+2025-01-29,Hydraulic Fluid,594,120,19
+2025-01-29,Gear Assembly,381,80,17
+2025-01-29,Bolt & Fasteners,1884,400,94
+2025-01-29,Electrical Wiring,361,70,13
+2025-01-29,Fuel Tank,237,50,9
+2025-01-30,Engine Block,737,100,13
+2025-01-30,Tractor Tyres,1303,150,29
+2025-01-30,Chassis Frame,460,60,11
+2025-01-30,Hydraulic Fluid,825,120,23
+2025-01-30,Gear Assembly,585,80,12
+2025-01-30,Bolt & Fasteners,2826,400,73
+2025-01-30,Electrical Wiring,548,70,14
+2025-01-30,Fuel Tank,351,50,11
+2025-01-31,Engine Block,716,100,21
+2025-01-31,Tractor Tyres,1276,150,27
+2025-01-31,Chassis Frame,452,60,8
+2025-01-31,Hydraulic Fluid,803,120,22
+2025-01-31,Gear Assembly,570,80,15
+2025-01-31,Bolt & Fasteners,2726,400,100
+2025-01-31,Electrical Wiring,533,70,15
+2025-01-31,Fuel Tank,339,50,12
+2025-02-01,Engine Block,694,100,22
+2025-02-01,Tractor Tyres,1245,150,31
+2025-02-01,Chassis Frame,440,60,12
+2025-02-01,Hydraulic Fluid,781,120,22
+2025-02-01,Gear Assembly,551,80,19
+2025-02-01,Bolt & Fasteners,2633,400,93
+2025-02-01,Electrical Wiring,523,70,10
+2025-02-01,Fuel Tank,328,50,11
+2025-02-02,Engine Block,680,100,14
+2025-02-02,Tractor Tyres,1216,150,29
+2025-02-02,Chassis Frame,431,60,9
+2025-02-02,Hydraulic Fluid,757,120,24
+2025-02-02,Gear Assembly,533,80,18
+2025-02-02,Bolt & Fasteners,2564,400,69
+2025-02-02,Electrical Wiring,513,70,10
+2025-02-02,Fuel Tank,320,50,8
+2025-02-03,Engine Block,661,100,19
+2025-02-03,Tractor Tyres,1190,150,26
+2025-02-03,Chassis Frame,421,60,10
+2025-02-03,Hydraulic Fluid,740,120,17
+2025-02-03,Gear Assembly,519,80,14
+2025-02-03,Bolt & Fasteners,2495,400,69
+2025-02-03,Electrical Wiring,498,70,15
+2025-02-03,Fuel Tank,313,50,7
+2025-02-04,Engine Block,642,100,19
+2025-02-04,Tractor Tyres,1165,150,25
+2025-02-04,Chassis Frame,410,60,11
+2025-02-04,Hydraulic Fluid,721,120,19
+2025-02-04,Gear Assembly,502,80,17
+2025-02-04,Bolt & Fasteners,2394,400,101
+2025-02-04,Electrical Wiring,481,70,17
+2025-02-04,Fuel Tank,303,50,10
+2025-02-05,Engine Block,625,100,17
+2025-02-05,Tractor Tyres,1130,150,35
+2025-02-05,Chassis Frame,397,60,13
+2025-02-05,Hydraulic Fluid,704,120,17
+2025-02-05,Gear Assembly,485,80,17
+2025-02-05,Bolt & Fasteners,2318,400,76
+2025-02-05,Electrical Wiring,470,70,11
+2025-02-05,Fuel Tank,295,50,8
+2025-02-06,Engine Block,610,100,15
+2025-02-06,Tractor Tyres,1100,150,30
+2025-02-06,Chassis Frame,387,60,10
+2025-02-06,Hydraulic Fluid,687,120,17
+2025-02-06,Gear Assembly,474,80,11
+2025-02-06,Bolt & Fasteners,2235,400,83
+2025-02-06,Electrical Wiring,455,70,15
+2025-02-06,Fuel Tank,287,50,8
+2025-02-07,Engine Block,598,100,12
+2025-02-07,Tractor Tyres,1077,150,23
+2025-02-07,Chassis Frame,373,60,14
+2025-02-07,Hydraulic Fluid,666,120,21
+2025-02-07,Gear Assembly,460,80,14
+2025-02-07,Bolt & Fasteners,2178,400,57
+2025-02-07,Electrical Wiring,440,70,15
+2025-02-07,Fuel Tank,277,50,10
+2025-02-08,Engine Block,584,100,14
+2025-02-08,Tractor Tyres,1055,150,22
+2025-02-08,Chassis Frame,362,60,11
+2025-02-08,Hydraulic Fluid,640,120,26
+2025-02-08,Gear Assembly,442,80,18
+2025-02-08,Bolt & Fasteners,2094,400,84
+2025-02-08,Electrical Wiring,425,70,15
+2025-02-08,Fuel Tank,270,50,7
+2025-02-09,Engine Block,566,100,18
+2025-02-09,Tractor Tyres,1022,150,33
+2025-02-09,Chassis Frame,353,60,9
+2025-02-09,Hydraulic Fluid,613,120,27
+2025-02-09,Gear Assembly,430,80,12
+2025-02-09,Bolt & Fasteners,2023,400,71
+2025-02-09,Electrical Wiring,410,70,15
+2025-02-09,Fuel Tank,260,50,10
+2025-02-10,Engine Block,762,100,20
+2025-02-10,Tractor Tyres,1433,150,36
+2025-02-10,Chassis Frame,550,60,11
+2025-02-10,Hydraulic Fluid,849,120,25
+2025-02-10,Gear Assembly,584,80,17
+2025-02-10,Bolt & Fasteners,3008,400,57
+2025-02-10,Electrical Wiring,550,70,18
+2025-02-10,Fuel Tank,362,50,11
+2025-02-11,Engine Block,742,100,20
+2025-02-11,Tractor Tyres,1403,150,30
+2025-02-11,Chassis Frame,537,60,13
+2025-02-11,Hydraulic Fluid,831,120,18
+2025-02-11,Gear Assembly,567,80,17
+2025-02-11,Bolt & Fasteners,2905,400,103
+2025-02-11,Electrical Wiring,535,70,15
+2025-02-11,Fuel Tank,353,50,9
+2025-02-12,Engine Block,720,100,22
+2025-02-12,Tractor Tyres,1382,150,21
+2025-02-12,Chassis Frame,524,60,13
+2025-02-12,Hydraulic Fluid,804,120,27
+2025-02-12,Gear Assembly,556,80,11
+2025-02-12,Bolt & Fasteners,2828,400,77
+2025-02-12,Electrical Wiring,524,70,11
+2025-02-12,Fuel Tank,343,50,10
+2025-02-13,Engine Block,701,100,19
+2025-02-13,Tractor Tyres,1356,150,26
+2025-02-13,Chassis Frame,513,60,11
+2025-02-13,Hydraulic Fluid,785,120,19
+2025-02-13,Gear Assembly,543,80,13
+2025-02-13,Bolt & Fasteners,2765,400,63
+2025-02-13,Electrical Wiring,507,70,17
+2025-02-13,Fuel Tank,336,50,7
+2025-02-14,Engine Block,679,100,22
+2025-02-14,Tractor Tyres,1325,150,31
+2025-02-14,Chassis Frame,503,60,10
+2025-02-14,Hydraulic Fluid,761,120,24
+2025-02-14,Gear Assembly,528,80,15
+2025-02-14,Bolt & Fasteners,2686,400,79
+2025-02-14,Electrical Wiring,497,70,10
+2025-02-14,Fuel Tank,327,50,9
+2025-02-15,Engine Block,664,100,15
+2025-02-15,Tractor Tyres,1304,150,21
+2025-02-15,Chassis Frame,493,60,10
+2025-02-15,Hydraulic Fluid,745,120,16
+2025-02-15,Gear Assembly,516,80,12
+2025-02-15,Bolt & Fasteners,2626,400,60
+2025-02-15,Electrical Wiring,487,70,10
+2025-02-15,Fuel Tank,319,50,8
+2025-02-16,Engine Block,641,100,23
+2025-02-16,Tractor Tyres,1283,150,21
+2025-02-16,Chassis Frame,481,60,12
+2025-02-16,Hydraulic Fluid,728,120,17
+2025-02-16,Gear Assembly,498,80,18
+2025-02-16,Bolt & Fasteners,2566,400,60
+2025-02-16,Electrical Wiring,470,70,17
+2025-02-16,Fuel Tank,309,50,10
+2025-02-17,Engine Block,629,100,12
+2025-02-17,Tractor Tyres,1246,150,37
+2025-02-17,Chassis Frame,469,60,12
+2025-02-17,Hydraulic Fluid,710,120,18
+2025-02-17,Gear Assembly,481,80,17
+2025-02-17,Bolt & Fasteners,2466,400,100
+2025-02-17,Electrical Wiring,457,70,13
+2025-02-17,Fuel Tank,301,50,8
+2025-02-18,Engine Block,608,100,21
+2025-02-18,Tractor Tyres,1213,150,33
+2025-02-18,Chassis Frame,455,60,14
+2025-02-18,Hydraulic Fluid,686,120,24
+2025-02-18,Gear Assembly,469,80,12
+2025-02-18,Bolt & Fasteners,2366,400,100
+2025-02-18,Electrical Wiring,447,70,10
+2025-02-18,Fuel Tank,293,50,8
+2025-02-19,Engine Block,590,100,18
+2025-02-19,Tractor Tyres,1182,150,31
+2025-02-19,Chassis Frame,447,60,8
+2025-02-19,Hydraulic Fluid,661,120,25
+2025-02-19,Gear Assembly,456,80,13
+2025-02-19,Bolt & Fasteners,2291,400,75
+2025-02-19,Electrical Wiring,431,70,16
+2025-02-19,Fuel Tank,284,50,9
+2025-02-20,Engine Block,803,100,13
+2025-02-20,Tractor Tyres,1480,150,38
+2025-02-20,Chassis Frame,602,60,10
+2025-02-20,Hydraulic Fluid,880,120,21
+2025-02-20,Gear Assembly,647,80,15
+2025-02-20,Bolt & Fasteners,3084,400,102
+2025-02-20,Electrical Wiring,603,70,12
+2025-02-20,Fuel Tank,424,50,9
+2025-02-21,Engine Block,789,100,14
+2025-02-21,Tractor Tyres,1456,150,24
+2025-02-21,Chassis Frame,589,60,13
+2025-02-21,Hydraulic Fluid,858,120,22
+2025-02-21,Gear Assembly,633,80,14
+2025-02-21,Bolt & Fasteners,3020,400,64
+2025-02-21,Electrical Wiring,592,70,11
+2025-02-21,Fuel Tank,417,50,7
+2025-02-22,Engine Block,776,100,13
+2025-02-22,Tractor Tyres,1425,150,31
+2025-02-22,Chassis Frame,575,60,14
+2025-02-22,Hydraulic Fluid,839,120,19
+2025-02-22,Gear Assembly,620,80,13
+2025-02-22,Bolt & Fasteners,2959,400,61
+2025-02-22,Electrical Wiring,579,70,13
+2025-02-22,Fuel Tank,410,50,7
+2025-02-23,Engine Block,754,100,22
+2025-02-23,Tractor Tyres,1392,150,33
+2025-02-23,Chassis Frame,560,60,15
+2025-02-23,Hydraulic Fluid,812,120,27
+2025-02-23,Gear Assembly,606,80,14
+2025-02-23,Bolt & Fasteners,2879,400,80
+2025-02-23,Electrical Wiring,568,70,11
+2025-02-23,Fuel Tank,401,50,9
+2025-02-24,Engine Block,732,100,22
+2025-02-24,Tractor Tyres,1371,150,21
+2025-02-24,Chassis Frame,546,60,14
+2025-02-24,Hydraulic Fluid,793,120,19
+2025-02-24,Gear Assembly,588,80,18
+2025-02-24,Bolt & Fasteners,2778,400,101
+2025-02-24,Electrical Wiring,553,70,15
+2025-02-24,Fuel Tank,391,50,10
+2025-02-25,Engine Block,715,100,17
+2025-02-25,Tractor Tyres,1335,150,36
+2025-02-25,Chassis Frame,531,60,15
+2025-02-25,Hydraulic Fluid,768,120,25
+2025-02-25,Gear Assembly,572,80,16
+2025-02-25,Bolt & Fasteners,2693,400,85
+2025-02-25,Electrical Wiring,537,70,16
+2025-02-25,Fuel Tank,381,50,10
+2025-02-26,Engine Block,694,100,21
+2025-02-26,Tractor Tyres,1305,150,30
+2025-02-26,Chassis Frame,523,60,8
+2025-02-26,Hydraulic Fluid,748,120,20
+2025-02-26,Gear Assembly,558,80,14
+2025-02-26,Bolt & Fasteners,2631,400,62
+2025-02-26,Electrical Wiring,527,70,10
+2025-02-26,Fuel Tank,371,50,10
+2025-02-27,Engine Block,681,100,13
+2025-02-27,Tractor Tyres,1279,150,26
+2025-02-27,Chassis Frame,510,60,13
+2025-02-27,Hydraulic Fluid,720,120,28
+2025-02-27,Gear Assembly,542,80,16
+2025-02-27,Bolt & Fasteners,2528,400,103
+2025-02-27,Electrical Wiring,512,70,15
+2025-02-27,Fuel Tank,363,50,8
+2025-02-28,Engine Block,662,100,19
+2025-02-28,Tractor Tyres,1246,150,33
+2025-02-28,Chassis Frame,499,60,11
+2025-02-28,Hydraulic Fluid,705,120,15
+2025-02-28,Gear Assembly,526,80,16
+2025-02-28,Bolt & Fasteners,2471,400,57
+2025-02-28,Electrical Wiring,497,70,15
+2025-02-28,Fuel Tank,356,50,7
+2025-03-01,Engine Block,644,100,18
+2025-03-01,Tractor Tyres,1216,150,30
+2025-03-01,Chassis Frame,491,60,8
+2025-03-01,Hydraulic Fluid,685,120,20
+2025-03-01,Gear Assembly,511,80,15
+2025-03-01,Bolt & Fasteners,2375,400,96
+2025-03-01,Electrical Wiring,480,70,17
+2025-03-01,Fuel Tank,347,50,9
+2025-03-02,Engine Block,624,100,20
+2025-03-02,Tractor Tyres,1190,150,26
+2025-03-02,Chassis Frame,481,60,10
+2025-03-02,Hydraulic Fluid,668,120,17
+2025-03-02,Gear Assembly,496,80,15
+2025-03-02,Bolt & Fasteners,2304,400,71
+2025-03-02,Electrical Wiring,470,70,10
+2025-03-02,Fuel Tank,336,50,11
+2025-03-03,Engine Block,604,100,20
+2025-03-03,Tractor Tyres,1163,150,27
+2025-03-03,Chassis Frame,473,60,8
+2025-03-03,Hydraulic Fluid,647,120,21
+2025-03-03,Gear Assembly,482,80,14
+2025-03-03,Bolt & Fasteners,2216,400,88
+2025-03-03,Electrical Wiring,458,70,12
+2025-03-03,Fuel Tank,325,50,11
+2025-03-04,Engine Block,582,100,22
+2025-03-04,Tractor Tyres,1138,150,25
+2025-03-04,Chassis Frame,458,60,15
+2025-03-04,Hydraulic Fluid,627,120,20
+2025-03-04,Gear Assembly,470,80,12
+2025-03-04,Bolt & Fasteners,2140,400,76
+2025-03-04,Electrical Wiring,448,70,10
+2025-03-04,Fuel Tank,318,50,7
+2025-03-05,Engine Block,565,100,17
+2025-03-05,Tractor Tyres,1104,150,34
+2025-03-05,Chassis Frame,444,60,14
+2025-03-05,Hydraulic Fluid,603,120,24
+2025-03-05,Gear Assembly,459,80,11
+2025-03-05,Bolt & Fasteners,2052,400,88
+2025-03-05,Electrical Wiring,433,70,15
+2025-03-05,Fuel Tank,307,50,11
+2025-03-06,Engine Block,544,100,21
+2025-03-06,Tractor Tyres,1068,150,36
+2025-03-06,Chassis Frame,433,60,11
+2025-03-06,Hydraulic Fluid,579,120,24
+2025-03-06,Gear Assembly,447,80,12
+2025-03-06,Bolt & Fasteners,1949,400,103
+2025-03-06,Electrical Wiring,422,70,11
+2025-03-06,Fuel Tank,300,50,7
+2025-03-07,Engine Block,530,100,14
+2025-03-07,Tractor Tyres,1034,150,34
+2025-03-07,Chassis Frame,422,60,11
+2025-03-07,Hydraulic Fluid,558,120,21
+2025-03-07,Gear Assembly,428,80,19
+2025-03-07,Bolt & Fasteners,1849,400,100
+2025-03-07,Electrical Wiring,410,70,12
+2025-03-07,Fuel Tank,292,50,8
+2025-03-08,Engine Block,509,100,21
+2025-03-08,Tractor Tyres,997,150,37
+2025-03-08,Chassis Frame,410,60,12
+2025-03-08,Hydraulic Fluid,535,120,23
+2025-03-08,Gear Assembly,416,80,12
+2025-03-08,Bolt & Fasteners,1755,400,94
+2025-03-08,Electrical Wiring,395,70,15
+2025-03-08,Fuel Tank,282,50,10
+2025-03-09,Engine Block,496,100,13
+2025-03-09,Tractor Tyres,960,150,37
+2025-03-09,Chassis Frame,398,60,12
+2025-03-09,Hydraulic Fluid,518,120,17
+2025-03-09,Gear Assembly,401,80,15
+2025-03-09,Bolt & Fasteners,1667,400,88
+2025-03-09,Electrical Wiring,381,70,14
+2025-03-09,Fuel Tank,271,50,11
+2025-03-10,Engine Block,820,100,18
+2025-03-10,Tractor Tyres,1284,150,21
+2025-03-10,Chassis Frame,571,60,9
+2025-03-10,Hydraulic Fluid,895,120,23
+2025-03-10,Gear Assembly,605,80,17
+2025-03-10,Bolt & Fasteners,2523,400,103
+2025-03-10,Electrical Wiring,549,70,16
+2025-03-10,Fuel Tank,415,50,10
+2025-03-11,Engine Block,801,100,19
+2025-03-11,Tractor Tyres,1261,150,23
+2025-03-11,Chassis Frame,560,60,11
+2025-03-11,Hydraulic Fluid,873,120,22
+2025-03-11,Gear Assembly,587,80,18
+2025-03-11,Bolt & Fasteners,2446,400,77
+2025-03-11,Electrical Wiring,532,70,17
+2025-03-11,Fuel Tank,406,50,9
+2025-03-12,Engine Block,783,100,18
+2025-03-12,Tractor Tyres,1226,150,35
+2025-03-12,Chassis Frame,548,60,12
+2025-03-12,Hydraulic Fluid,845,120,28
+2025-03-12,Gear Assembly,571,80,16
+2025-03-12,Bolt & Fasteners,2365,400,81
+2025-03-12,Electrical Wiring,523,70,9
+2025-03-12,Fuel Tank,397,50,9
+2025-03-13,Engine Block,768,100,15
+2025-03-13,Tractor Tyres,1192,150,34
+2025-03-13,Chassis Frame,539,60,9
+2025-03-13,Hydraulic Fluid,827,120,18
+2025-03-13,Gear Assembly,559,80,12
+2025-03-13,Bolt & Fasteners,2303,400,62
+2025-03-13,Electrical Wiring,511,70,12
+2025-03-13,Fuel Tank,385,50,12
+2025-03-14,Engine Block,748,100,20
+2025-03-14,Tractor Tyres,1158,150,34
+2025-03-14,Chassis Frame,525,60,14
+2025-03-14,Hydraulic Fluid,809,120,18
+2025-03-14,Gear Assembly,541,80,18
+2025-03-14,Bolt & Fasteners,2241,400,62
+2025-03-14,Electrical Wiring,499,70,12
+2025-03-14,Fuel Tank,375,50,10
+2025-03-15,Engine Block,735,100,13
+2025-03-15,Tractor Tyres,1124,150,34
+2025-03-15,Chassis Frame,514,60,11
+2025-03-15,Hydraulic Fluid,784,120,25
+2025-03-15,Gear Assembly,527,80,14
+2025-03-15,Bolt & Fasteners,2177,400,64
+2025-03-15,Electrical Wiring,484,70,15
+2025-03-15,Fuel Tank,367,50,8
+2025-03-16,Engine Block,718,100,17
+2025-03-16,Tractor Tyres,1102,150,22
+2025-03-16,Chassis Frame,502,60,12
+2025-03-16,Hydraulic Fluid,760,120,24
+2025-03-16,Gear Assembly,514,80,13
+2025-03-16,Bolt & Fasteners,2076,400,101
+2025-03-16,Electrical Wiring,467,70,17
+2025-03-16,Fuel Tank,356,50,11
+2025-03-17,Engine Block,698,100,20
+2025-03-17,Tractor Tyres,1077,150,25
+2025-03-17,Chassis Frame,489,60,13
+2025-03-17,Hydraulic Fluid,742,120,18
+2025-03-17,Gear Assembly,503,80,11
+2025-03-17,Bolt & Fasteners,1973,400,103
+2025-03-17,Electrical Wiring,452,70,15
+2025-03-17,Fuel Tank,347,50,9
+2025-03-18,Engine Block,683,100,15
+2025-03-18,Tractor Tyres,1046,150,31
+2025-03-18,Chassis Frame,481,60,8
+2025-03-18,Hydraulic Fluid,726,120,16
+2025-03-18,Gear Assembly,493,80,10
+2025-03-18,Bolt & Fasteners,1894,400,79
+2025-03-18,Electrical Wiring,438,70,14
+2025-03-18,Fuel Tank,340,50,7
+2025-03-19,Engine Block,663,100,20
+2025-03-19,Tractor Tyres,1021,150,25
+2025-03-19,Chassis Frame,468,60,13
+2025-03-19,Hydraulic Fluid,698,120,28
+2025-03-19,Gear Assembly,477,80,16
+2025-03-19,Bolt & Fasteners,1796,400,98
+2025-03-19,Electrical Wiring,421,70,17
+2025-03-19,Fuel Tank,331,50,9
+2025-03-20,Engine Block,970,100,20
+2025-03-20,Tractor Tyres,1376,150,27
+2025-03-20,Chassis Frame,638,60,15
+2025-03-20,Hydraulic Fluid,1000,120,18
+2025-03-20,Gear Assembly,685,80,17
+2025-03-20,Bolt & Fasteners,2961,400,87
+2025-03-20,Electrical Wiring,602,70,15
+2025-03-20,Fuel Tank,474,50,11
+2025-03-21,Engine Block,951,100,19
+2025-03-21,Tractor Tyres,1349,150,27
+2025-03-21,Chassis Frame,627,60,11
+2025-03-21,Hydraulic Fluid,972,120,28
+2025-03-21,Gear Assembly,674,80,11
+2025-03-21,Bolt & Fasteners,2893,400,68
+2025-03-21,Electrical Wiring,589,70,13
+2025-03-21,Fuel Tank,462,50,12
+2025-03-22,Engine Block,937,100,14
+2025-03-22,Tractor Tyres,1324,150,25
+2025-03-22,Chassis Frame,619,60,8
+2025-03-22,Hydraulic Fluid,948,120,24
+2025-03-22,Gear Assembly,662,80,12
+2025-03-22,Bolt & Fasteners,2819,400,74
+2025-03-22,Electrical Wiring,576,70,13
+2025-03-22,Fuel Tank,450,50,12
+2025-03-23,Engine Block,920,100,17
+2025-03-23,Tractor Tyres,1301,150,23
+2025-03-23,Chassis Frame,607,60,12
+2025-03-23,Hydraulic Fluid,920,120,28
+2025-03-23,Gear Assembly,647,80,15
+2025-03-23,Bolt & Fasteners,2716,400,103
+2025-03-23,Electrical Wiring,560,70,16
+2025-03-23,Fuel Tank,443,50,7
+2025-03-24,Engine Block,901,100,19
+2025-03-24,Tractor Tyres,1275,150,26
+2025-03-24,Chassis Frame,595,60,12
+2025-03-24,Hydraulic Fluid,901,120,19
+2025-03-24,Gear Assembly,634,80,13
+2025-03-24,Bolt & Fasteners,2616,400,100
+2025-03-24,Electrical Wiring,549,70,11
+2025-03-24,Fuel Tank,431,50,12
+2025-03-25,Engine Block,889,100,12
+2025-03-25,Tractor Tyres,1253,150,22
+2025-03-25,Chassis Frame,581,60,14
+2025-03-25,Hydraulic Fluid,878,120,23
+2025-03-25,Gear Assembly,617,80,17
+2025-03-25,Bolt & Fasteners,2550,400,66
+2025-03-25,Electrical Wiring,535,70,14
+2025-03-25,Fuel Tank,420,50,11
+2025-03-26,Engine Block,870,100,19
+2025-03-26,Tractor Tyres,1224,150,29
+2025-03-26,Chassis Frame,566,60,15
+2025-03-26,Hydraulic Fluid,854,120,24
+2025-03-26,Gear Assembly,599,80,18
+2025-03-26,Bolt & Fasteners,2459,400,91
+2025-03-26,Electrical Wiring,520,70,15
+2025-03-26,Fuel Tank,413,50,7
+2025-03-27,Engine Block,854,100,16
+2025-03-27,Tractor Tyres,1188,150,36
+2025-03-27,Chassis Frame,556,60,10
+2025-03-27,Hydraulic Fluid,838,120,16
+2025-03-27,Gear Assembly,586,80,13
+2025-03-27,Bolt & Fasteners,2393,400,66
+2025-03-27,Electrical Wiring,503,70,17
+2025-03-27,Fuel Tank,401,50,12
+2025-03-28,Engine Block,837,100,17
+2025-03-28,Tractor Tyres,1166,150,22
+2025-03-28,Chassis Frame,543,60,13
+2025-03-28,Hydraulic Fluid,815,120,23
+2025-03-28,Gear Assembly,567,80,19
+2025-03-28,Bolt & Fasteners,2311,400,82
+2025-03-28,Electrical Wiring,491,70,12
+2025-03-28,Fuel Tank,391,50,10
+2025-03-29,Engine Block,814,100,23
+2025-03-29,Tractor Tyres,1133,150,33
+2025-03-29,Chassis Frame,530,60,13
+2025-03-29,Hydraulic Fluid,797,120,18
+2025-03-29,Gear Assembly,550,80,17
+2025-03-29,Bolt & Fasteners,2219,400,92
+2025-03-29,Electrical Wiring,479,70,12
+2025-03-29,Fuel Tank,382,50,9
+2025-03-30,Engine Block,1037,100,15
+2025-03-30,Tractor Tyres,1500,150,21
+2025-03-30,Chassis Frame,638,60,12
+2025-03-30,Hydraulic Fluid,1176,120,19
+2025-03-30,Gear Assembly,767,80,15
+2025-03-30,Bolt & Fasteners,3349,400,75
+2025-03-30,Electrical Wiring,693,70,11
+2025-03-30,Fuel Tank,524,50,7
+2025-03-31,Engine Block,1021,100,16
+2025-03-31,Tractor Tyres,1466,150,34
+2025-03-31,Chassis Frame,626,60,12
+2025-03-31,Hydraulic Fluid,1155,120,21
+2025-03-31,Gear Assembly,755,80,12
+2025-03-31,Bolt & Fasteners,3263,400,86
+2025-03-31,Electrical Wiring,676,70,17
+2025-03-31,Fuel Tank,513,50,11
+2025-04-01,Engine Block,1008,100,13
+2025-04-01,Tractor Tyres,1439,150,27
+2025-04-01,Chassis Frame,611,60,15
+2025-04-01,Hydraulic Fluid,1133,120,22
+2025-04-01,Gear Assembly,739,80,16
+2025-04-01,Bolt & Fasteners,3164,400,99
+2025-04-01,Electrical Wiring,659,70,17
+2025-04-01,Fuel Tank,503,50,10
+2025-04-02,Engine Block,991,100,17
+2025-04-02,Tractor Tyres,1412,150,27
+2025-04-02,Chassis Frame,598,60,13
+2025-04-02,Hydraulic Fluid,1114,120,19
+2025-04-02,Gear Assembly,727,80,12
+2025-04-02,Bolt & Fasteners,3091,400,73
+2025-04-02,Electrical Wiring,648,70,11
+2025-04-02,Fuel Tank,492,50,11
+2025-04-03,Engine Block,972,100,19
+2025-04-03,Tractor Tyres,1383,150,29
+2025-04-03,Chassis Frame,587,60,11
+2025-04-03,Hydraulic Fluid,1087,120,27
+2025-04-03,Gear Assembly,717,80,10
+2025-04-03,Bolt & Fasteners,2999,400,92
+2025-04-03,Electrical Wiring,631,70,17
+2025-04-03,Fuel Tank,483,50,9
+2025-04-04,Engine Block,954,100,18
+2025-04-04,Tractor Tyres,1345,150,38
+2025-04-04,Chassis Frame,578,60,9
+2025-04-04,Hydraulic Fluid,1065,120,22
+2025-04-04,Gear Assembly,703,80,14
+2025-04-04,Bolt & Fasteners,2931,400,68
+2025-04-04,Electrical Wiring,615,70,16
+2025-04-04,Fuel Tank,471,50,12
+2025-04-05,Engine Block,933,100,21
+2025-04-05,Tractor Tyres,1321,150,24
+2025-04-05,Chassis Frame,569,60,9
+2025-04-05,Hydraulic Fluid,1042,120,23
+2025-04-05,Gear Assembly,692,80,11
+2025-04-05,Bolt & Fasteners,2843,400,88
+2025-04-05,Electrical Wiring,601,70,14
+2025-04-05,Fuel Tank,461,50,10
+2025-04-06,Engine Block,915,100,18
+2025-04-06,Tractor Tyres,1293,150,28
+2025-04-06,Chassis Frame,560,60,9
+2025-04-06,Hydraulic Fluid,1023,120,19
+2025-04-06,Gear Assembly,677,80,15
+2025-04-06,Bolt & Fasteners,2756,400,87
+2025-04-06,Electrical Wiring,585,70,16
+2025-04-06,Fuel Tank,450,50,11
+2025-04-07,Engine Block,892,100,23
+2025-04-07,Tractor Tyres,1267,150,26
+2025-04-07,Chassis Frame,552,60,8
+2025-04-07,Hydraulic Fluid,1004,120,19
+2025-04-07,Gear Assembly,660,80,17
+2025-04-07,Bolt & Fasteners,2679,400,77
+2025-04-07,Electrical Wiring,569,70,16
+2025-04-07,Fuel Tank,440,50,10
+2025-04-08,Engine Block,870,100,22
+2025-04-08,Tractor Tyres,1229,150,38
+2025-04-08,Chassis Frame,544,60,8
+2025-04-08,Hydraulic Fluid,983,120,21
+2025-04-08,Gear Assembly,645,80,15
+2025-04-08,Bolt & Fasteners,2611,400,68
+2025-04-08,Electrical Wiring,556,70,13
+2025-04-08,Fuel Tank,429,50,11
+2025-04-09,Engine Block,855,100,15
+2025-04-09,Tractor Tyres,1198,150,31
+2025-04-09,Chassis Frame,531,60,13
+2025-04-09,Hydraulic Fluid,967,120,16
+2025-04-09,Gear Assembly,631,80,14
+2025-04-09,Bolt & Fasteners,2543,400,68
+2025-04-09,Electrical Wiring,541,70,15
+2025-04-09,Fuel Tank,421,50,8
+2025-04-10,Engine Block,1097,100,22
+2025-04-10,Tractor Tyres,1599,150,24
+2025-04-10,Chassis Frame,678,60,11
+2025-04-10,Hydraulic Fluid,1277,120,23
+2025-04-10,Gear Assembly,787,80,11
+2025-04-10,Bolt & Fasteners,3587,400,91
+2025-04-10,Electrical Wiring,753,70,12
+2025-04-10,Fuel Tank,571,50,9
+2025-04-11,Engine Block,1082,100,15
+2025-04-11,Tractor Tyres,1577,150,22
+2025-04-11,Chassis Frame,663,60,15
+2025-04-11,Hydraulic Fluid,1257,120,20
+2025-04-11,Gear Assembly,770,80,17
+2025-04-11,Bolt & Fasteners,3518,400,69
+2025-04-11,Electrical Wiring,738,70,15
+2025-04-11,Fuel Tank,559,50,12
+2025-04-12,Engine Block,1069,100,13
+2025-04-12,Tractor Tyres,1542,150,35
+2025-04-12,Chassis Frame,651,60,12
+2025-04-12,Hydraulic Fluid,1234,120,23
+2025-04-12,Gear Assembly,755,80,15
+2025-04-12,Bolt & Fasteners,3421,400,97
+2025-04-12,Electrical Wiring,728,70,10
+2025-04-12,Fuel Tank,551,50,8
+2025-04-13,Engine Block,1047,100,22
+2025-04-13,Tractor Tyres,1508,150,34
+2025-04-13,Chassis Frame,643,60,8
+2025-04-13,Hydraulic Fluid,1212,120,22
+2025-04-13,Gear Assembly,740,80,15
+2025-04-13,Bolt & Fasteners,3346,400,75
+2025-04-13,Electrical Wiring,716,70,12
+2025-04-13,Fuel Tank,540,50,11
+2025-04-14,Engine Block,1033,100,14
+2025-04-14,Tractor Tyres,1473,150,35
+2025-04-14,Chassis Frame,629,60,14
+2025-04-14,Hydraulic Fluid,1192,120,20
+2025-04-14,Gear Assembly,727,80,13
+2025-04-14,Bolt & Fasteners,3277,400,69
+2025-04-14,Electrical Wiring,703,70,13
+2025-04-14,Fuel Tank,529,50,11
+2025-04-15,Engine Block,1017,100,16
+2025-04-15,Tractor Tyres,1442,150,31
+2025-04-15,Chassis Frame,618,60,11
+2025-04-15,Hydraulic Fluid,1173,120,19
+2025-04-15,Gear Assembly,717,80,10
+2025-04-15,Bolt & Fasteners,3221,400,56
+2025-04-15,Electrical Wiring,692,70,11
+2025-04-15,Fuel Tank,520,50,9
+2025-04-16,Engine Block,996,100,21
+2025-04-16,Tractor Tyres,1407,150,35
+2025-04-16,Chassis Frame,608,60,10
+2025-04-16,Hydraulic Fluid,1155,120,18
+2025-04-16,Gear Assembly,705,80,12
+2025-04-16,Bolt & Fasteners,3149,400,72
+2025-04-16,Electrical Wiring,679,70,13
+2025-04-16,Fuel Tank,511,50,9
+2025-04-17,Engine Block,982,100,14
+2025-04-17,Tractor Tyres,1384,150,23
+2025-04-17,Chassis Frame,600,60,8
+2025-04-17,Hydraulic Fluid,1138,120,17
+2025-04-17,Gear Assembly,689,80,16
+2025-04-17,Bolt & Fasteners,3082,400,67
+2025-04-17,Electrical Wiring,666,70,13
+2025-04-17,Fuel Tank,501,50,10
+2025-04-18,Engine Block,960,100,22
+2025-04-18,Tractor Tyres,1348,150,36
+2025-04-18,Chassis Frame,587,60,13
+2025-04-18,Hydraulic Fluid,1123,120,15
+2025-04-18,Gear Assembly,674,80,15
+2025-04-18,Bolt & Fasteners,2989,400,93
+2025-04-18,Electrical Wiring,657,70,9
+2025-04-18,Fuel Tank,491,50,10
+2025-04-19,Engine Block,939,100,21
+2025-04-19,Tractor Tyres,1319,150,29
+2025-04-19,Chassis Frame,579,60,8
+2025-04-19,Hydraulic Fluid,1108,120,15
+2025-04-19,Gear Assembly,660,80,14
+2025-04-19,Bolt & Fasteners,2926,400,63
+2025-04-19,Electrical Wiring,642,70,15
+2025-04-19,Fuel Tank,480,50,11
+2025-04-20,Engine Block,1258,100,14
+2025-04-20,Tractor Tyres,1645,150,28
+2025-04-20,Chassis Frame,757,60,13
+2025-04-20,Hydraulic Fluid,1478,120,23
+2025-04-20,Gear Assembly,908,80,17
+2025-04-20,Bolt & Fasteners,4098,400,76
+2025-04-20,Electrical Wiring,840,70,18
+2025-04-20,Fuel Tank,611,50,7
+2025-04-21,Engine Block,1240,100,18
+2025-04-21,Tractor Tyres,1621,150,24
+2025-04-21,Chassis Frame,742,60,15
+2025-04-21,Hydraulic Fluid,1461,120,17
+2025-04-21,Gear Assembly,896,80,12
+2025-04-21,Bolt & Fasteners,3999,400,99
+2025-04-21,Electrical Wiring,827,70,13
+2025-04-21,Fuel Tank,604,50,7
+2025-04-22,Engine Block,1221,100,19
+2025-04-22,Tractor Tyres,1590,150,31
+2025-04-22,Chassis Frame,734,60,8
+2025-04-22,Hydraulic Fluid,1433,120,28
+2025-04-22,Gear Assembly,881,80,15
+2025-04-22,Bolt & Fasteners,3917,400,82
+2025-04-22,Electrical Wiring,813,70,14
+2025-04-22,Fuel Tank,594,50,10
+2025-04-23,Engine Block,1206,100,15
+2025-04-23,Tractor Tyres,1564,150,26
+2025-04-23,Chassis Frame,722,60,12
+2025-04-23,Hydraulic Fluid,1407,120,26
+2025-04-23,Gear Assembly,871,80,10
+2025-04-23,Bolt & Fasteners,3833,400,84
+2025-04-23,Electrical Wiring,797,70,16
+2025-04-23,Fuel Tank,587,50,7
+2025-04-24,Engine Block,1194,100,12
+2025-04-24,Tractor Tyres,1538,150,26
+2025-04-24,Chassis Frame,710,60,12
+2025-04-24,Hydraulic Fluid,1390,120,17
+2025-04-24,Gear Assembly,857,80,14
+2025-04-24,Bolt & Fasteners,3751,400,82
+2025-04-24,Electrical Wiring,783,70,14
+2025-04-24,Fuel Tank,579,50,8
+2025-04-25,Engine Block,1178,100,16
+2025-04-25,Tractor Tyres,1503,150,35
+2025-04-25,Chassis Frame,695,60,15
+2025-04-25,Hydraulic Fluid,1364,120,26
+2025-04-25,Gear Assembly,842,80,15
+2025-04-25,Bolt & Fasteners,3676,400,75
+2025-04-25,Electrical Wiring,771,70,12
+2025-04-25,Fuel Tank,572,50,7
+2025-04-26,Engine Block,1165,100,13
+2025-04-26,Tractor Tyres,1470,150,33
+2025-04-26,Chassis Frame,685,60,10
+2025-04-26,Hydraulic Fluid,1346,120,18
+2025-04-26,Gear Assembly,823,80,19
+2025-04-26,Bolt & Fasteners,3611,400,65
+2025-04-26,Electrical Wiring,760,70,11
+2025-04-26,Fuel Tank,565,50,7
+2025-04-27,Engine Block,1147,100,18
+2025-04-27,Tractor Tyres,1438,150,32
+2025-04-27,Chassis Frame,674,60,11
+2025-04-27,Hydraulic Fluid,1324,120,22
+2025-04-27,Gear Assembly,806,80,17
+2025-04-27,Bolt & Fasteners,3516,400,95
+2025-04-27,Electrical Wiring,743,70,17
+2025-04-27,Fuel Tank,554,50,11
+2025-04-28,Engine Block,1129,100,18
+2025-04-28,Tractor Tyres,1414,150,24
+2025-04-28,Chassis Frame,665,60,9
+2025-04-28,Hydraulic Fluid,1308,120,16
+2025-04-28,Gear Assembly,790,80,16
+2025-04-28,Bolt & Fasteners,3422,400,94
+2025-04-28,Electrical Wiring,729,70,14
+2025-04-28,Fuel Tank,547,50,7
+2025-04-29,Engine Block,1111,100,18
+2025-04-29,Tractor Tyres,1377,150,37
+2025-04-29,Chassis Frame,653,60,12
+2025-04-29,Hydraulic Fluid,1282,120,26
+2025-04-29,Gear Assembly,773,80,17
+2025-04-29,Bolt & Fasteners,3322,400,100
+2025-04-29,Electrical Wiring,713,70,16
+2025-04-29,Fuel Tank,536,50,11
+2025-04-30,Engine Block,1304,100,15
+2025-04-30,Tractor Tyres,1696,150,30
+2025-04-30,Chassis Frame,784,60,15
+2025-04-30,Hydraulic Fluid,1565,120,26
+2025-04-30,Gear Assembly,1032,80,13
+2025-04-30,Bolt & Fasteners,4283,400,73
+2025-04-30,Electrical Wiring,913,70,10
+2025-04-30,Fuel Tank,671,50,8
+2025-05-01,Engine Block,1286,100,18
+2025-05-01,Tractor Tyres,1663,150,33
+2025-05-01,Chassis Frame,771,60,13
+2025-05-01,Hydraulic Fluid,1543,120,22
+2025-05-01,Gear Assembly,1019,80,13
+2025-05-01,Bolt & Fasteners,4187,400,96
+2025-05-01,Electrical Wiring,901,70,12
+2025-05-01,Fuel Tank,661,50,10
+2025-05-02,Engine Block,1270,100,16
+2025-05-02,Tractor Tyres,1627,150,36
+2025-05-02,Chassis Frame,760,60,11
+2025-05-02,Hydraulic Fluid,1523,120,20
+2025-05-02,Gear Assembly,1003,80,16
+2025-05-02,Bolt & Fasteners,4103,400,84
+2025-05-02,Electrical Wiring,891,70,10
+2025-05-02,Fuel Tank,651,50,10
+2025-05-03,Engine Block,1250,100,20
+2025-05-03,Tractor Tyres,1589,150,38
+2025-05-03,Chassis Frame,748,60,12
+2025-05-03,Hydraulic Fluid,1503,120,20
+2025-05-03,Gear Assembly,991,80,12
+2025-05-03,Bolt & Fasteners,4006,400,97
+2025-05-03,Electrical Wiring,875,70,16
+2025-05-03,Fuel Tank,643,50,8
+2025-05-04,Engine Block,1236,100,14
+2025-05-04,Tractor Tyres,1556,150,33
+2025-05-04,Chassis Frame,738,60,10
+2025-05-04,Hydraulic Fluid,1484,120,19
+2025-05-04,Gear Assembly,980,80,11
+2025-05-04,Bolt & Fasteners,3938,400,68
+2025-05-04,Electrical Wiring,862,70,13
+2025-05-04,Fuel Tank,632,50,11
+2025-05-05,Engine Block,1220,100,16
+2025-05-05,Tractor Tyres,1530,150,26
+2025-05-05,Chassis Frame,728,60,10
+2025-05-05,Hydraulic Fluid,1463,120,21
+2025-05-05,Gear Assembly,968,80,12
+2025-05-05,Bolt & Fasteners,3859,400,79
+2025-05-05,Electrical Wiring,847,70,15
+2025-05-05,Fuel Tank,625,50,7
+2025-05-06,Engine Block,1208,100,12
+2025-05-06,Tractor Tyres,1508,150,22
+2025-05-06,Chassis Frame,716,60,12
+2025-05-06,Hydraulic Fluid,1437,120,26
+2025-05-06,Gear Assembly,958,80,10
+2025-05-06,Bolt & Fasteners,3759,400,100
+2025-05-06,Electrical Wiring,837,70,10
+2025-05-06,Fuel Tank,613,50,12
+2025-05-07,Engine Block,1191,100,17
+2025-05-07,Tractor Tyres,1476,150,32
+2025-05-07,Chassis Frame,704,60,12
+2025-05-07,Hydraulic Fluid,1416,120,21
+2025-05-07,Gear Assembly,940,80,18
+2025-05-07,Bolt & Fasteners,3667,400,92
+2025-05-07,Electrical Wiring,824,70,13
+2025-05-07,Fuel Tank,606,50,7
+2025-05-08,Engine Block,1178,100,13
+2025-05-08,Tractor Tyres,1441,150,35
+2025-05-08,Chassis Frame,692,60,12
+2025-05-08,Hydraulic Fluid,1395,120,21
+2025-05-08,Gear Assembly,924,80,16
+2025-05-08,Bolt & Fasteners,3570,400,97
+2025-05-08,Electrical Wiring,809,70,15
+2025-05-08,Fuel Tank,595,50,11
+2025-05-09,Engine Block,1158,100,20
+2025-05-09,Tractor Tyres,1414,150,27
+2025-05-09,Chassis Frame,682,60,10
+2025-05-09,Hydraulic Fluid,1370,120,25
+2025-05-09,Gear Assembly,911,80,13
+2025-05-09,Bolt & Fasteners,3471,400,99
+2025-05-09,Electrical Wiring,799,70,10
+2025-05-09,Fuel Tank,588,50,7
+2025-05-10,Engine Block,1433,100,22
+2025-05-10,Tractor Tyres,1888,150,27
+2025-05-10,Chassis Frame,836,60,13
+2025-05-10,Hydraulic Fluid,1740,120,16
+2025-05-10,Gear Assembly,1073,80,18
+2025-05-10,Bolt & Fasteners,4701,400,96
+2025-05-10,Electrical Wiring,993,70,14
+2025-05-10,Fuel Tank,700,50,9
+2025-05-11,Engine Block,1413,100,20
+2025-05-11,Tractor Tyres,1852,150,36
+2025-05-11,Chassis Frame,823,60,13
+2025-05-11,Hydraulic Fluid,1718,120,22
+2025-05-11,Gear Assembly,1062,80,11
+2025-05-11,Bolt & Fasteners,4643,400,58
+2025-05-11,Electrical Wiring,980,70,13
+2025-05-11,Fuel Tank,693,50,7
+2025-05-12,Engine Block,1395,100,18
+2025-05-12,Tractor Tyres,1825,150,27
+2025-05-12,Chassis Frame,810,60,13
+2025-05-12,Hydraulic Fluid,1699,120,19
+2025-05-12,Gear Assembly,1047,80,15
+2025-05-12,Bolt & Fasteners,4562,400,81
+2025-05-12,Electrical Wiring,971,70,9
+2025-05-12,Fuel Tank,686,50,7
+2025-05-13,Engine Block,1380,100,15
+2025-05-13,Tractor Tyres,1789,150,36
+2025-05-13,Chassis Frame,801,60,9
+2025-05-13,Hydraulic Fluid,1675,120,24
+2025-05-13,Gear Assembly,1028,80,19
+2025-05-13,Bolt & Fasteners,4469,400,93
+2025-05-13,Electrical Wiring,960,70,11
+2025-05-13,Fuel Tank,674,50,12
+2025-05-14,Engine Block,1367,100,13
+2025-05-14,Tractor Tyres,1760,150,29
+2025-05-14,Chassis Frame,787,60,14
+2025-05-14,Hydraulic Fluid,1652,120,23
+2025-05-14,Gear Assembly,1014,80,14
+2025-05-14,Bolt & Fasteners,4399,400,70
+2025-05-14,Electrical Wiring,948,70,12
+2025-05-14,Fuel Tank,664,50,10
+2025-05-15,Engine Block,1351,100,16
+2025-05-15,Tractor Tyres,1722,150,38
+2025-05-15,Chassis Frame,772,60,15
+2025-05-15,Hydraulic Fluid,1626,120,26
+2025-05-15,Gear Assembly,1000,80,14
+2025-05-15,Bolt & Fasteners,4310,400,89
+2025-05-15,Electrical Wiring,931,70,17
+2025-05-15,Fuel Tank,652,50,12
+2025-05-16,Engine Block,1334,100,17
+2025-05-16,Tractor Tyres,1699,150,23
+2025-05-16,Chassis Frame,764,60,8
+2025-05-16,Hydraulic Fluid,1603,120,23
+2025-05-16,Gear Assembly,984,80,16
+2025-05-16,Bolt & Fasteners,4214,400,96
+2025-05-16,Electrical Wiring,919,70,12
+2025-05-16,Fuel Tank,644,50,8
+2025-05-17,Engine Block,1318,100,16
+2025-05-17,Tractor Tyres,1672,150,27
+2025-05-17,Chassis Frame,755,60,9
+2025-05-17,Hydraulic Fluid,1579,120,24
+2025-05-17,Gear Assembly,969,80,15
+2025-05-17,Bolt & Fasteners,4124,400,90
+2025-05-17,Electrical Wiring,907,70,12
+2025-05-17,Fuel Tank,636,50,8
+2025-05-18,Engine Block,1301,100,17
+2025-05-18,Tractor Tyres,1636,150,36
+2025-05-18,Chassis Frame,747,60,8
+2025-05-18,Hydraulic Fluid,1553,120,26
+2025-05-18,Gear Assembly,956,80,13
+2025-05-18,Bolt & Fasteners,4027,400,97
+2025-05-18,Electrical Wiring,891,70,16
+2025-05-18,Fuel Tank,627,50,9
+2025-05-19,Engine Block,1281,100,20
+2025-05-19,Tractor Tyres,1613,150,23
+2025-05-19,Chassis Frame,733,60,14
+2025-05-19,Hydraulic Fluid,1533,120,20
+2025-05-19,Gear Assembly,942,80,14
+2025-05-19,Bolt & Fasteners,3938,400,89
+2025-05-19,Electrical Wiring,875,70,16
+2025-05-19,Fuel Tank,619,50,8
+2025-05-20,Engine Block,1520,100,19
+2025-05-20,Tractor Tyres,2071,150,27
+2025-05-20,Chassis Frame,873,60,11
+2025-05-20,Hydraulic Fluid,1765,120,26
+2025-05-20,Gear Assembly,1115,80,16
+2025-05-20,Bolt & Fasteners,4782,400,56
+2025-05-20,Electrical Wiring,1075,70,14
+2025-05-20,Fuel Tank,714,50,7
+2025-05-21,Engine Block,1498,100,22
+2025-05-21,Tractor Tyres,2049,150,22
+2025-05-21,Chassis Frame,859,60,14
+2025-05-21,Hydraulic Fluid,1747,120,18
+2025-05-21,Gear Assembly,1098,80,17
+2025-05-21,Bolt & Fasteners,4712,400,70
+2025-05-21,Electrical Wiring,1058,70,17
+2025-05-21,Fuel Tank,703,50,11
+2025-05-22,Engine Block,1482,100,16
+2025-05-22,Tractor Tyres,2027,150,22
+2025-05-22,Chassis Frame,846,60,13
+2025-05-22,Hydraulic Fluid,1724,120,23
+2025-05-22,Gear Assembly,1088,80,10
+2025-05-22,Bolt & Fasteners,4656,400,56
+2025-05-22,Electrical Wiring,1042,70,16
+2025-05-22,Fuel Tank,695,50,8
+2025-05-23,Engine Block,1463,100,19
+2025-05-23,Tractor Tyres,1998,150,29
+2025-05-23,Chassis Frame,832,60,14
+2025-05-23,Hydraulic Fluid,1697,120,27
+2025-05-23,Gear Assembly,1069,80,19
+2025-05-23,Bolt & Fasteners,4593,400,63
+2025-05-23,Electrical Wiring,1025,70,17
+2025-05-23,Fuel Tank,687,50,8
+2025-05-24,Engine Block,1445,100,18
+2025-05-24,Tractor Tyres,1968,150,30
+2025-05-24,Chassis Frame,824,60,8
+2025-05-24,Hydraulic Fluid,1670,120,27
+2025-05-24,Gear Assembly,1058,80,11
+2025-05-24,Bolt & Fasteners,4504,400,89
+2025-05-24,Electrical Wiring,1009,70,16
+2025-05-24,Fuel Tank,676,50,11
+2025-05-25,Engine Block,1431,100,14
+2025-05-25,Tractor Tyres,1939,150,29
+2025-05-25,Chassis Frame,810,60,14
+2025-05-25,Hydraulic Fluid,1651,120,19
+2025-05-25,Gear Assembly,1044,80,14
+2025-05-25,Bolt & Fasteners,4435,400,69
+2025-05-25,Electrical Wiring,996,70,13
+2025-05-25,Fuel Tank,664,50,12
+2025-05-26,Engine Block,1414,100,17
+2025-05-26,Tractor Tyres,1908,150,31
+2025-05-26,Chassis Frame,799,60,11
+2025-05-26,Hydraulic Fluid,1630,120,21
+2025-05-26,Gear Assembly,1034,80,10
+2025-05-26,Bolt & Fasteners,4366,400,69
+2025-05-26,Electrical Wiring,983,70,13
+2025-05-26,Fuel Tank,654,50,10
+2025-05-27,Engine Block,1397,100,17
+2025-05-27,Tractor Tyres,1881,150,27
+2025-05-27,Chassis Frame,788,60,11
+2025-05-27,Hydraulic Fluid,1612,120,18
+2025-05-27,Gear Assembly,1016,80,18
+2025-05-27,Bolt & Fasteners,4285,400,81
+2025-05-27,Electrical Wiring,974,70,9
+2025-05-27,Fuel Tank,647,50,7
+2025-05-28,Engine Block,1374,100,23
+2025-05-28,Tractor Tyres,1857,150,24
+2025-05-28,Chassis Frame,774,60,14
+2025-05-28,Hydraulic Fluid,1596,120,16
+2025-05-28,Gear Assembly,998,80,18
+2025-05-28,Bolt & Fasteners,4188,400,97
+2025-05-28,Electrical Wiring,960,70,14
+2025-05-28,Fuel Tank,640,50,7
+2025-05-29,Engine Block,1359,100,15
+2025-05-29,Tractor Tyres,1829,150,28
+2025-05-29,Chassis Frame,763,60,11
+2025-05-29,Hydraulic Fluid,1577,120,19
+2025-05-29,Gear Assembly,988,80,10
+2025-05-29,Bolt & Fasteners,4104,400,84
+2025-05-29,Electrical Wiring,946,70,14
+2025-05-29,Fuel Tank,632,50,8
+2025-05-30,Engine Block,1695,100,13
+2025-05-30,Tractor Tyres,2301,150,29
+2025-05-30,Chassis Frame,875,60,11
+2025-05-30,Hydraulic Fluid,1855,120,19
+2025-05-30,Gear Assembly,1208,80,18
+2025-05-30,Bolt & Fasteners,5415,400,69
+2025-05-30,Electrical Wiring,1178,70,12
+2025-05-30,Fuel Tank,734,50,12
+2025-05-31,Engine Block,1680,100,15
+2025-05-31,Tractor Tyres,2272,150,29
+2025-05-31,Chassis Frame,862,60,13
+2025-05-31,Hydraulic Fluid,1833,120,22
+2025-05-31,Gear Assembly,1189,80,19
+2025-05-31,Bolt & Fasteners,5325,400,90
+2025-05-31,Electrical Wiring,1167,70,11
+2025-05-31,Fuel Tank,727,50,7
+2025-06-01,Engine Block,1660,100,20
+2025-06-01,Tractor Tyres,2249,150,23
+2025-06-01,Chassis Frame,848,60,14
+2025-06-01,Hydraulic Fluid,1814,120,19
+2025-06-01,Gear Assembly,1176,80,13
+2025-06-01,Bolt & Fasteners,5269,400,56
+2025-06-01,Electrical Wiring,1152,70,15
+2025-06-01,Fuel Tank,720,50,7
+2025-06-02,Engine Block,1640,100,20
+2025-06-02,Tractor Tyres,2220,150,29
+2025-06-02,Chassis Frame,834,60,14
+2025-06-02,Hydraulic Fluid,1791,120,23
+2025-06-02,Gear Assembly,1165,80,11
+2025-06-02,Bolt & Fasteners,5177,400,92
+2025-06-02,Electrical Wiring,1142,70,10
+2025-06-02,Fuel Tank,711,50,9
+2025-06-03,Engine Block,1626,100,14
+2025-06-03,Tractor Tyres,2186,150,34
+2025-06-03,Chassis Frame,820,60,14
+2025-06-03,Hydraulic Fluid,1769,120,22
+2025-06-03,Gear Assembly,1150,80,15
+2025-06-03,Bolt & Fasteners,5085,400,92
+2025-06-03,Electrical Wiring,1133,70,9
+2025-06-03,Fuel Tank,699,50,12
+2025-06-04,Engine Block,1612,100,14
+2025-06-04,Tractor Tyres,2148,150,38
+2025-06-04,Chassis Frame,807,60,13
+2025-06-04,Hydraulic Fluid,1744,120,25
+2025-06-04,Gear Assembly,1134,80,16
+2025-06-04,Bolt & Fasteners,5007,400,78
+2025-06-04,Electrical Wiring,1119,70,14
+2025-06-04,Fuel Tank,692,50,7
+2025-06-05,Engine Block,1593,100,19
+2025-06-05,Tractor Tyres,2116,150,32
+2025-06-05,Chassis Frame,793,60,14
+2025-06-05,Hydraulic Fluid,1722,120,22
+2025-06-05,Gear Assembly,1123,80,11
+2025-06-05,Bolt & Fasteners,4937,400,70
+2025-06-05,Electrical Wiring,1104,70,15
+2025-06-05,Fuel Tank,684,50,8
+2025-06-06,Engine Block,1578,100,15
+2025-06-06,Tractor Tyres,2081,150,35
+2025-06-06,Chassis Frame,781,60,12
+2025-06-06,Hydraulic Fluid,1700,120,22
+2025-06-06,Gear Assembly,1110,80,13
+2025-06-06,Bolt & Fasteners,4846,400,91
+2025-06-06,Electrical Wiring,1092,70,12
+2025-06-06,Fuel Tank,673,50,11
+2025-06-07,Engine Block,1565,100,13
+2025-06-07,Tractor Tyres,2045,150,36
+2025-06-07,Chassis Frame,770,60,11
+2025-06-07,Hydraulic Fluid,1679,120,21
+2025-06-07,Gear Assembly,1095,80,15
+2025-06-07,Bolt & Fasteners,4761,400,85
+2025-06-07,Electrical Wiring,1082,70,10
+2025-06-07,Fuel Tank,662,50,11
+2025-06-08,Engine Block,1550,100,15
+2025-06-08,Tractor Tyres,2008,150,37
+2025-06-08,Chassis Frame,756,60,14
+2025-06-08,Hydraulic Fluid,1660,120,19
+2025-06-08,Gear Assembly,1078,80,17
+2025-06-08,Bolt & Fasteners,4688,400,73
+2025-06-08,Electrical Wiring,1072,70,10
+2025-06-08,Fuel Tank,650,50,12
+2025-06-09,Engine Block,1531,100,19
+2025-06-09,Tractor Tyres,1979,150,29
+2025-06-09,Chassis Frame,745,60,11
+2025-06-09,Hydraulic Fluid,1641,120,19
+2025-06-09,Gear Assembly,1059,80,19
+2025-06-09,Bolt & Fasteners,4626,400,62
+2025-06-09,Electrical Wiring,1060,70,12
+2025-06-09,Fuel Tank,641,50,9
+2025-06-10,Engine Block,1784,100,17
+2025-06-10,Tractor Tyres,2309,150,24
+2025-06-10,Chassis Frame,937,60,10
+2025-06-10,Hydraulic Fluid,2001,120,16
+2025-06-10,Gear Assembly,1299,80,17
+2025-06-10,Bolt & Fasteners,5485,400,98
+2025-06-10,Electrical Wiring,1237,70,11
+2025-06-10,Fuel Tank,788,50,8
+2025-06-11,Engine Block,1765,100,19
+2025-06-11,Tractor Tyres,2273,150,36
+2025-06-11,Chassis Frame,929,60,8
+2025-06-11,Hydraulic Fluid,1974,120,27
+2025-06-11,Gear Assembly,1286,80,13
+2025-06-11,Bolt & Fasteners,5406,400,79
+2025-06-11,Electrical Wiring,1224,70,13
+2025-06-11,Fuel Tank,777,50,11
+2025-06-12,Engine Block,1748,100,17
+2025-06-12,Tractor Tyres,2236,150,37
+2025-06-12,Chassis Frame,915,60,14
+2025-06-12,Hydraulic Fluid,1948,120,26
+2025-06-12,Gear Assembly,1275,80,11
+2025-06-12,Bolt & Fasteners,5309,400,97
+2025-06-12,Electrical Wiring,1208,70,16
+2025-06-12,Fuel Tank,770,50,7
+2025-06-13,Engine Block,1735,100,13
+2025-06-13,Tractor Tyres,2214,150,22
+2025-06-13,Chassis Frame,907,60,8
+2025-06-13,Hydraulic Fluid,1926,120,22
+2025-06-13,Gear Assembly,1256,80,19
+2025-06-13,Bolt & Fasteners,5232,400,77
+2025-06-13,Electrical Wiring,1194,70,14
+2025-06-13,Fuel Tank,758,50,12
+2025-06-14,Engine Block,1720,100,15
+2025-06-14,Tractor Tyres,2178,150,36
+2025-06-14,Chassis Frame,895,60,12
+2025-06-14,Hydraulic Fluid,1904,120,22
+2025-06-14,Gear Assembly,1243,80,13
+2025-06-14,Bolt & Fasteners,5150,400,82
+2025-06-14,Electrical Wiring,1184,70,10
+2025-06-14,Fuel Tank,747,50,11
+2025-06-15,Engine Block,1705,100,15
+2025-06-15,Tractor Tyres,2142,150,36
+2025-06-15,Chassis Frame,884,60,11
+2025-06-15,Hydraulic Fluid,1887,120,17
+2025-06-15,Gear Assembly,1227,80,16
+2025-06-15,Bolt & Fasteners,5087,400,63
+2025-06-15,Electrical Wiring,1168,70,16
+2025-06-15,Fuel Tank,735,50,12
+2025-06-16,Engine Block,1684,100,21
+2025-06-16,Tractor Tyres,2121,150,21
+2025-06-16,Chassis Frame,872,60,12
+2025-06-16,Hydraulic Fluid,1863,120,24
+2025-06-16,Gear Assembly,1210,80,17
+2025-06-16,Bolt & Fasteners,5029,400,58
+2025-06-16,Electrical Wiring,1155,70,13
+2025-06-16,Fuel Tank,725,50,10
+2025-06-17,Engine Block,1670,100,14
+2025-06-17,Tractor Tyres,2095,150,26
+2025-06-17,Chassis Frame,861,60,11
+2025-06-17,Hydraulic Fluid,1837,120,26
+2025-06-17,Gear Assembly,1192,80,18
+2025-06-17,Bolt & Fasteners,4943,400,86
+2025-06-17,Electrical Wiring,1142,70,13
+2025-06-17,Fuel Tank,717,50,8
+2025-06-18,Engine Block,1647,100,23
+2025-06-18,Tractor Tyres,2057,150,38
+2025-06-18,Chassis Frame,846,60,15
+2025-06-18,Hydraulic Fluid,1812,120,25
+2025-06-18,Gear Assembly,1179,80,13
+2025-06-18,Bolt & Fasteners,4848,400,95
+2025-06-18,Electrical Wiring,1129,70,13
+2025-06-18,Fuel Tank,709,50,8
+2025-06-19,Engine Block,1627,100,20
+2025-06-19,Tractor Tyres,2035,150,22
+2025-06-19,Chassis Frame,838,60,8
+2025-06-19,Hydraulic Fluid,1791,120,21
+2025-06-19,Gear Assembly,1165,80,14
+2025-06-19,Bolt & Fasteners,4750,400,98
+2025-06-19,Electrical Wiring,1119,70,10
+2025-06-19,Fuel Tank,702,50,7
+2025-06-20,Engine Block,1817,100,14
+2025-06-20,Tractor Tyres,2491,150,22
+2025-06-20,Chassis Frame,1015,60,11
+2025-06-20,Hydraulic Fluid,2121,120,28
+2025-06-20,Gear Assembly,1327,80,10
+2025-06-20,Bolt & Fasteners,5768,400,98
+2025-06-20,Electrical Wiring,1332,70,16
+2025-06-20,Fuel Tank,861,50,12
+2025-06-21,Engine Block,1799,100,18
+2025-06-21,Tractor Tyres,2464,150,27
+2025-06-21,Chassis Frame,1000,60,15
+2025-06-21,Hydraulic Fluid,2099,120,22
+2025-06-21,Gear Assembly,1316,80,11
+2025-06-21,Bolt & Fasteners,5682,400,86
+2025-06-21,Electrical Wiring,1318,70,14
+2025-06-21,Fuel Tank,849,50,12
+2025-06-22,Engine Block,1780,100,19
+2025-06-22,Tractor Tyres,2437,150,27
+2025-06-22,Chassis Frame,985,60,15
+2025-06-22,Hydraulic Fluid,2074,120,25
+2025-06-22,Gear Assembly,1300,80,16
+2025-06-22,Bolt & Fasteners,5612,400,70
+2025-06-22,Electrical Wiring,1306,70,12
+2025-06-22,Fuel Tank,838,50,11
+2025-06-23,Engine Block,1767,100,13
+2025-06-23,Tractor Tyres,2412,150,25
+2025-06-23,Chassis Frame,972,60,13
+2025-06-23,Hydraulic Fluid,2053,120,21
+2025-06-23,Gear Assembly,1286,80,14
+2025-06-23,Bolt & Fasteners,5549,400,63
+2025-06-23,Electrical Wiring,1293,70,13
+2025-06-23,Fuel Tank,827,50,11
+2025-06-24,Engine Block,1752,100,15
+2025-06-24,Tractor Tyres,2391,150,21
+2025-06-24,Chassis Frame,959,60,13
+2025-06-24,Hydraulic Fluid,2025,120,28
+2025-06-24,Gear Assembly,1271,80,15
+2025-06-24,Bolt & Fasteners,5488,400,61
+2025-06-24,Electrical Wiring,1281,70,12
+2025-06-24,Fuel Tank,815,50,12
+2025-06-25,Engine Block,1737,100,15
+2025-06-25,Tractor Tyres,2360,150,31
+2025-06-25,Chassis Frame,948,60,11
+2025-06-25,Hydraulic Fluid,2007,120,18
+2025-06-25,Gear Assembly,1254,80,17
+2025-06-25,Bolt & Fasteners,5397,400,91
+2025-06-25,Electrical Wiring,1266,70,15
+2025-06-25,Fuel Tank,807,50,8
+2025-06-26,Engine Block,1724,100,13
+2025-06-26,Tractor Tyres,2329,150,31
+2025-06-26,Chassis Frame,936,60,12
+2025-06-26,Hydraulic Fluid,1990,120,17
+2025-06-26,Gear Assembly,1243,80,11
+2025-06-26,Bolt & Fasteners,5338,400,59
+2025-06-26,Electrical Wiring,1248,70,18
+2025-06-26,Fuel Tank,796,50,11
+2025-06-27,Engine Block,1702,100,22
+2025-06-27,Tractor Tyres,2305,150,24
+2025-06-27,Chassis Frame,921,60,15
+2025-06-27,Hydraulic Fluid,1973,120,17
+2025-06-27,Gear Assembly,1228,80,15
+2025-06-27,Bolt & Fasteners,5243,400,95
+2025-06-27,Electrical Wiring,1236,70,12
+2025-06-27,Fuel Tank,787,50,9
+2025-06-28,Engine Block,1689,100,13
+2025-06-28,Tractor Tyres,2282,150,23
+2025-06-28,Chassis Frame,909,60,12
+2025-06-28,Hydraulic Fluid,1949,120,24
+2025-06-28,Gear Assembly,1211,80,17
+2025-06-28,Bolt & Fasteners,5161,400,82
+2025-06-28,Electrical Wiring,1221,70,15
+2025-06-28,Fuel Tank,780,50,7
+2025-06-29,Engine Block,1675,100,14
+2025-06-29,Tractor Tyres,2244,150,38
+2025-06-29,Chassis Frame,901,60,8
+2025-06-29,Hydraulic Fluid,1925,120,24
+2025-06-29,Gear Assembly,1199,80,12
+2025-06-29,Bolt & Fasteners,5071,400,90
+2025-06-29,Electrical Wiring,1206,70,15
+2025-06-29,Fuel Tank,772,50,8
+2025-06-30,Engine Block,1958,100,15
+2025-06-30,Tractor Tyres,2582,150,28
+2025-06-30,Chassis Frame,1021,60,13
+2025-06-30,Hydraulic Fluid,2231,120,26
+2025-06-30,Gear Assembly,1431,80,11
+2025-06-30,Bolt & Fasteners,5969,400,80
+2025-06-30,Electrical Wiring,1364,70,13
+2025-06-30,Fuel Tank,876,50,8
